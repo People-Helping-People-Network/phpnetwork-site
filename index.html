@@ -504,7 +504,7 @@ header.open .nav .ddm a{font-size:17px!important}
 /* ---- gift picker ---- */
 .picker{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--panel);border-radius:24px;overflow:hidden;min-height:480px}
 .pk-l{padding:clamp(26px,4vw,52px);display:flex;flex-direction:column;justify-content:center}
-.amts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:24px}
+.amts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:24px}
 .amt{font:inherit;font-weight:700;font-size:15px;white-space:nowrap;color:var(--title);background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:0 4px;min-height:44px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
 .amt:hover{border-color:var(--title)}
 .amt[aria-pressed=true]{background:var(--title);border-color:var(--title);color:#fff}
@@ -533,6 +533,9 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 .pk-big{margin:18px 0 0;font-size:15px;color:var(--soft)}
 .pk-big b{color:var(--title)}
 .pk-big a{color:var(--title);font-weight:700}
+.pk-hook{margin:8px 0 0;font-size:17px;color:var(--soft)}
+.pk-hook b{color:var(--green);font-weight:700}
+.pk-fine{margin:10px 0 0;font-size:13px;color:var(--soft)}
 .pk-r{position:relative;min-height:320px}
 .pk-r>*{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;transition:opacity .5s ease}
 .pk-r>.on{opacity:1}
@@ -541,7 +544,7 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 .pk-ph b{color:var(--title);font-size:17px}
 @media(max-width:820px){.picker{grid-template-columns:minmax(0,1fr)}.pk-r{order:-1;min-height:240px}.pv{min-height:0}}
 @media(prefers-reduced-motion:reduce){.pk-r>*{transition:none}}
-@media(max-width:520px){.amts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.amts{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
 
 /* ---- floating centered rating card ---- */
 .heroimg{padding:0!important}
@@ -666,6 +669,23 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 @media(max-width:520px){.sc-row,.sc-row3{grid-template-columns:minmax(0,1fr)}}
 .mlink{display:inline-block;margin-top:16px;font-size:15px;font-weight:600;color:var(--title);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .2s}
 .mlink:hover{border-color:var(--title)}
+
+/* gala slide-in */
+.gpop{position:fixed;right:28px;bottom:28px;z-index:60;width:410px;max-width:calc(100vw - 32px);background:var(--card,#fff);color:var(--ink);border:1px solid var(--line);border-radius:20px;box-shadow:0 28px 70px -22px rgba(23,50,77,.5);overflow:hidden;transform:translateY(24px);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.gpop.show{transform:none;opacity:1}
+.gpop>img{display:block;width:100%;height:190px;object-fit:cover}
+.gpop .gb{padding:20px 22px 22px}
+.gpop .gk{font-size:13px;font-weight:700;color:#8A6A22;letter-spacing:.02em}
+.gpop h3{font-family:var(--serif);font-weight:400;font-size:29px;line-height:1.1;color:var(--title);margin:6px 0 8px}
+.gpop p{font-size:15px;color:var(--soft);margin:0 0 16px}
+.gpop .gacts{display:flex;align-items:center;gap:16px}
+.gpop .gacts .btn{min-height:46px;padding:0 22px}
+.gpop .glater{background:none;border:0;font:inherit;font-weight:600;color:var(--soft);cursor:pointer;padding:8px 2px}
+.gpop .glater:hover{color:var(--title)}
+.gpop .gx{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--navy);font-size:21px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.gpop .gx:hover{background:var(--navy);color:#fff}
+@media(max-width:600px){.gpop{left:12px;right:12px;bottom:12px;width:auto;display:grid;grid-template-columns:96px 1fr}.gpop>img{height:100%;min-height:150px}.gpop .gb{padding:14px 44px 14px 14px}.gpop h3{font-size:20px}.gpop p,.gpop .glater,.gpop .gv{display:none}.gpop .gacts .btn{min-height:40px;padding:0 14px;font-size:14px}.gpop .gx{background:transparent;box-shadow:none}}
+@media(prefers-reduced-motion:reduce){.gpop{transition:none}}
 </style>
 
 </head>
@@ -730,10 +750,12 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
     <div class="picker" id="picker">
       <div class="pk-l">
         <h2>See your gift at work</h2>
+        <p class="pk-hook"><b>$1</b> can help provide a meal for a family in need.</p>
         <div class="amts" role="group" aria-label="Choose a gift amount" id="amts"></div>
-        <div class="pv" aria-live="polite"><span class="pv-amt" id="pvAmt">$96</span><b id="pvTxt">A wheelchair that changes a life</b></div>
-        <div class="pk-act"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" id="pvBtn" target="_blank" rel="noopener">Give $96</a><span class="pk-note"><b>100%</b> of your gift goes directly to our programs.</span></div>
+        <div class="pv" aria-live="polite"><span class="pv-amt" id="pvAmt">$300</span><b id="pvTxt">A culinary student's scholarship</b></div>
+        <div class="pk-act"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" id="pvBtn" target="_blank" rel="noopener">Give $300</a><span class="pk-note"><b>100%</b> of your gift goes directly to our programs.</span></div>
         <p class="pk-big"><b>Thinking bigger?</b> Larger gifts have helped build hospitals, burn centers, churches and more. <a href="mailto:info@phpnetwork.org?subject=Larger%20gift">Talk with us</a> about a project that fits you.</p>
+        <p class="pk-fine">Impact examples reflect current program costs. Every gift supports all of PHP's programs.</p>
       </div>
       <div class="pk-r" id="pkImgs"></div>
     </div>
@@ -1094,16 +1116,16 @@ const areas=[["house","Housing","Safe, decent homes built alongside the families
 document.getElementById('areas').innerHTML=areas.map(a=>`<span class="prog"><svg viewBox="0 0 48 48" aria-hidden="true">${ic[a[0]]}</svg>${a[1]}</span>`).join('');
 /* Seasonal feature: change this one object to swap the homepage spotlight */
 const feature={tag:"Saturday, February 13, 2027 · Indiana Roof Ballroom",title:"Servant's Heart Award Gala",text:"Join us in Indianapolis for our black-tie evening celebrating people who serve. Tickets, tables and sponsorships are open now.",button:"Tickets & Sponsorships",link:"https://secure.anedot.com/phpnetwork/events/2027shag",photo:"Photo: the Gala",img:"gala",alt:"A speaker addresses a full ballroom of guests at the Servant's Heart Award Gala",slides:[["gala-give", "Guests at dinner while the screens invite them to give the gift of hope", "50% 50%"], ["gala-award", "An honoree receives the Servant's Heart Award on stage", "45% 40%"], ["gala-guests", "Guests in evening gowns at the entrance to the gala", "50% 35%"], ["gala-crowd", "A full ballroom of guests in black tie at the Servant's Heart Award Gala", "50% 60%"], ["gala-speaker", "A smiling speaker at the podium", "40% 40%"], ["gala-friends", "Two guests smiling at the gala entrance", "50% 28%"], ["gala-entry", "The view down the red carpet into the ballroom, with the PHP logo lit on the floor", "50% 60%"], ["gala-laugh", "A guest in a tuxedo laughing with his table", "60% 40%"], ["gala-remarks", "A speaker delivers remarks beside the award trophies", "40% 45%"], ["gala-table", "A guest smiling at her table during dinner", "50% 40%"], ["gala", "A speaker addresses a full ballroom of guests at the Servant's Heart Award Gala", ""], ["gala-group", "A large group of friends in black tie on a staircase before the gala", "50% 35%"], ["gala-stage", "A speaker at the podium in front of the PHP logo", "50% 45%"], ["gala-room", "The Indiana Roof Ballroom set for dinner, with a jazz trio on stage", "50% 55%"], ["gala-trophy", "The Servant's Heart Award trophy in front of the PHP logo", "25% 90%"]]};
-const gifts=[["$500","provides 2,000 meals","hunger","Hands holding packs of fortified rice meals"],["$5,000","provides a fresh water well system","water","A child drinks from a clean water tap"],["$12,000","builds a new home for a family","housing","A smiling man stands in the doorway of his new home"]];
+const gifts=[["$500","provides 500 meals","hunger","Hands holding packs of fortified rice meals"],["$5,000","provides a fresh water well system","water","A child drinks from a clean water tap"],["$15,000","builds a new home for a family","housing","A smiling man stands in the doorway of his new home"]];
 document.querySelectorAll('[data-gifts]').forEach(e=>e.innerHTML=gifts.map(g=>`<div class="gift"><img src="${g[2]}.jpg" alt="${g[3]}" loading="lazy"><b>${g[0]}</b><span>${g[1]}</span></div>`).join(''));
-const GIFTS=[[25,"A dental exam and cleaning","dental","A dentist in a PHP surgical cap treats a patient in the dental chair"],[96,"A wheelchair that changes a life","wheelchair-boy","A smiling boy sits in his new wheelchair"],[300,"A culinary student's scholarship","culinary","A chef in a PHP apron teaches culinary students to cut vegetables"],[1000,"4,000 meals for families","hunger","Hands holding packs of fortified rice meals"],[5000,"A fresh water well for a community","water","A child drinks from a clean water tap"],[12000,"A new home for a family","housing","A smiling man stands in the doorway of his new home"]];
+const GIFTS=[[25,"A dental exam and cleaning","dental","A dentist in a PHP surgical cap treats a patient in the dental chair"],[100,"Emergency essentials for a family after a disaster","disaster","Volunteers in Here I Am shirts with stacks of relief supplies"],[300,"A culinary student's scholarship","culinary","A chef in a PHP apron teaches culinary students to cut vegetables"],[1000,"1,000 meals for families","hunger","Hands holding packs of fortified rice meals"],[2500,"A full day of medical clinic care","early-clinic","A doctor listens to a little girl's heartbeat at a free clinic"],[5000,"A fresh water well for a community","water","A child drinks from a clean water tap"],[15000,"A new home for a family","housing","A smiling man stands in the doorway of his new home"]];
 const money=n=>'$'+n.toLocaleString('en-US');
 document.getElementById('amts').innerHTML=GIFTS.map((g,i)=>`<button type="button" class="amt" data-i="${i}">${money(g[0])}</button>`).join('');
 document.getElementById('pkImgs').innerHTML=GIFTS.map((g,i)=>g[2]?`<img src="${g[2]}.jpg" alt="${g[3]}" data-i="${i}" loading="lazy">`:`<div class="pk-ph" data-i="${i}" role="img" aria-label="${g[3]}"><b>Photo needed</b><span>${g[3].replace('Photo needed: ','')}</span></div>`).join('');
 function pick(i){const g=GIFTS[i];document.getElementById('pvAmt').textContent=money(g[0]);document.getElementById('pvTxt').textContent=g[1];document.getElementById('pvBtn').textContent='Give '+money(g[0]);
 document.querySelectorAll('.amt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));document.querySelectorAll('#pkImgs>*').forEach(im=>im.classList.toggle('on',im.dataset.i==i))}
 document.getElementById('amts').addEventListener('click',e=>{const b=e.target.closest('.amt');if(b)pick(+b.dataset.i)});
-pick(1);
+pick(2);
 const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black-tie attire</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}" target="_blank" rel="noopener">${feature.button}</a></div>${feature.slides&&feature.slides.length>1?`<div class="fshow">${feature.slides.map((x,i)=>`<img class="fimg${i?'':' on'}" src="${x[0]}.jpg" alt="${x[1]}"${x[2]?` style="object-position:${x[2]}"`:''} loading="lazy">`).join('')}<button type="button" class="farr fprev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="farr fnext" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><div class="fdots">${feature.slides.map((x,i)=>`<button type="button" aria-label="Show photo ${i+1}"${i?'':' aria-current="true"'}></button>`).join('')}</div></div>`:feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
 document.getElementById('feature').innerHTML=fh;
 document.querySelectorAll('[data-feature]').forEach(e=>e.innerHTML=fh);
@@ -1190,4 +1212,20 @@ f.addEventListener('submit',e=>{const g=id=>document.getElementById(id);
 }
 </script>
 
+<aside class="gpop" id="gpop" role="dialog" aria-label="Servant's Heart Award Gala" hidden>
+<button type="button" class="gx" id="gpopX" aria-label="Close">×</button>
+<img src="gala-give.jpg" alt="">
+<div class="gb"><div class="gk">Feb 13, 2027<span class="gv"> · Indiana Roof Ballroom</span></div><h3>Servant's Heart Award Gala</h3><p>Join us for a black-tie evening celebrating people who serve.</p>
+<div class="gacts"><a class="btn give" href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Get Tickets</a><button type="button" class="glater" id="gpopL">Maybe later</button></div></div></aside>
+<script>
+(function(){const END=new Date('2027-02-14T00:00:00'),K='php-gala-pop-2027',el=document.getElementById('gpop');if(!el||new Date()>=END)return;
+try{if(localStorage.getItem(K))return}catch(e){}
+let shown=false;const open=()=>{if(shown)return;shown=true;el.hidden=false;requestAnimationFrame(()=>el.classList.add('show'));cleanup()};
+const close=()=>{el.classList.remove('show');setTimeout(()=>el.hidden=true,400);try{localStorage.setItem(K,'1')}catch(e){}};
+const onScroll=()=>{if(scrollY>innerHeight*0.6)open()};const t=setTimeout(open,20000);
+function cleanup(){removeEventListener('scroll',onScroll);clearTimeout(t)}
+addEventListener('scroll',onScroll,{passive:true});
+document.getElementById('gpopX').onclick=close;document.getElementById('gpopL').onclick=close;el.querySelector('.btn').addEventListener('click',close);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&shown)close()})})();
+</script>
 </body></html>
