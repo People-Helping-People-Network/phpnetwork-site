@@ -14,8 +14,10 @@
 <meta property="og:title" content="The People Helping People Network">
 <meta property="og:description" content="Ordinary gifts. Extraordinary impact. Homes, meals, healthcare and education for families in need.">
 <meta property="og:url" content="https://people-helping-people-network.github.io/phpnetwork-site/">
-<meta property="og:image" content="https://people-helping-people-network.github.io/phpnetwork-site/hero.jpg">
-<meta property="og:image:alt" content="A young girl peeks over a wrapped gift">
+<meta property="og:image" content="https://people-helping-people-network.github.io/phpnetwork-site/socialshare.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The PHP logo and the words Ordinary gifts. Extraordinary impact. over photos of volunteers serving families">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -480,7 +482,8 @@ header.open .nav .ddm a{font-size:17px!important}
 .pk-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
 .pk-note{font-size:14px;color:var(--soft)}
 .pk-note b{color:var(--title)}
-.fbar-w{padding:32px 0 56px}
+section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
+.fbar-w{padding:clamp(28px,3.5vw,44px) max(5vw,16px,env(safe-area-inset-right,0px)) clamp(48px,6vw,72px) max(5vw,16px,env(safe-area-inset-left,0px))}
 .fbar{background:var(--navy);color:#fff;border-radius:20px;padding:28px 32px;display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.4fr);gap:20px 32px;align-items:center}
 .fbar h2{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1;margin:0;color:#fff}
 .fbar .fb-sub{margin:6px 0 0;font-size:15px;color:rgba(255,255,255,.78)}
@@ -706,10 +709,6 @@ header.open .nav .ddm a{font-size:17px!important}
     </div>
   </div></div>
   <div class="band" style="padding-top:0"><div class="wrap"><div class="feature" id="feature"></div></div></div>
-  <div class="band close"><img class="closebg" src="sunset.jpg" alt="" loading="lazy"><div class="wrap">
-  <h2>Hope changes<br>everything.</h2>
-  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Give today</a>
-</div></div>
 </section>
 
 <!-- ABOUT: OUR STORY -->
@@ -1041,7 +1040,7 @@ function pick(i){const g=GIFTS[i];document.getElementById('pvAmt').textContent=m
 document.querySelectorAll('.amt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));document.querySelectorAll('#pkImgs>*').forEach(im=>im.classList.toggle('on',im.dataset.i==i))}
 document.getElementById('amts').addEventListener('click',e=>{const b=e.target.closest('.amt');if(b)pick(+b.dataset.i)});
 pick(1);
-const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black Tie</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}" target="_blank" rel="noopener">${feature.button}</a></div>${feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
+const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black-tie attire</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}" target="_blank" rel="noopener">${feature.button}</a></div>${feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
 document.getElementById('feature').innerHTML=fh;
 document.querySelectorAll('[data-feature]').forEach(e=>e.innerHTML=fh);
 const people=[["Jeff Cardwell","Founder & Chairman","Leads the network he started in 2000. A builder by trade, he connects businesses, churches, medical professionals, government leaders and everyday people to real needs."],["David Snell","Secretary · Housing & Community Development","Co-founder and leader of The Fuller Center for Housing, a longtime PHP partner, with more than three decades helping families worldwide get safe, decent housing."],["Rich Van Paris","Treasurer · Finance & Stewardship","A Certified Public Accountant with decades of experience who helps ensure every donation is managed responsibly and put toward lasting impact."],["Dr. Michael Elmore","Board Member · Medicine & Global Health","Has joined PHP medical mission teams in Guatemala since 2003. His work shaped PHP's view that health is tied to housing, clean water and living conditions."],["Sara Marshall","Board Member · Strategy & Technology","First joined PHP at age 11 on the 2000 El Salvador trip. Her career has focused on connecting government, business, technology and people to complex problems."]];
