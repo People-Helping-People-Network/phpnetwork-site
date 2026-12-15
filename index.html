@@ -1254,10 +1254,9 @@ f.addEventListener('submit',e=>{const g=id=>document.getElementById(id);
 <div class="gb"><div class="gk">Feb 13, 2027<span class="gv"> · Indiana Roof Ballroom</span></div><h3>Servant's Heart Award Gala</h3><p>Join us for a black-tie evening celebrating people who serve.</p>
 <div class="gacts"><a class="btn give" href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Get Tickets</a><button type="button" class="glater" id="gpopL">Maybe later</button></div></div></aside>
 <script>
-(function(){const END=new Date('2027-02-14T00:00:00'),K='php-gala-pop-2027',el=document.getElementById('gpop');if(!el||new Date()>=END)return;
-try{if(localStorage.getItem(K))return}catch(e){}
+(function(){const END=new Date('2027-02-14T00:00:00'),el=document.getElementById('gpop');if(!el||new Date()>=END)return;
 let shown=false;const open=()=>{if(shown)return;shown=true;el.hidden=false;requestAnimationFrame(()=>el.classList.add('show'));cleanup()};
-const close=()=>{el.classList.remove('show');setTimeout(()=>el.hidden=true,400);try{localStorage.setItem(K,'1')}catch(e){}};
+const close=()=>{el.classList.remove('show');setTimeout(()=>el.hidden=true,400)};
 const onScroll=()=>{if(scrollY>innerHeight*0.6)open()};const t=setTimeout(open,20000);
 function cleanup(){removeEventListener('scroll',onScroll);clearTimeout(t)}
 addEventListener('scroll',onScroll,{passive:true});
