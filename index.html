@@ -184,6 +184,9 @@ dd{margin:2px 0 0;font-size:18px;font-weight:600;color:var(--title)}
 .reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:28px;padding-bottom:10px;scrollbar-width:thin}
 .reel figure{flex:0 0 clamp(230px,27vw,320px);margin:0;scroll-snap-align:start;min-width:0}
 .reel img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.reel.early{margin-top:18px}
+.reel.early figure{flex-basis:clamp(260px,34vw,420px)}
+.reel.early img{aspect-ratio:4/3}
 .way{padding:0 26px 26px;overflow:hidden}
 .wimg{display:block;width:calc(100% + 52px);max-width:none;margin:0 -26px 10px;aspect-ratio:16/10;object-fit:cover}
 .fig1{margin:0}
@@ -752,11 +755,8 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
     </div>
   </div></div>
   <div class="band" style="padding-top:0"><div class="wrap">
-    <span class="label">The Early Years</span>
-    <div class="ba" style="margin-top:14px">
-      <figure><img src="early-build.jpg" alt="An early PHP team gathers outside a new block home under construction" loading="lazy"><figcaption>An early build trip [caption: confirm year and place]</figcaption></figure>
-      <figure><img src="early-beans.jpg" alt="Two volunteers hold up a sack of donated beans in a warehouse" loading="lazy"><figcaption>Sacks of donated beans ready for families [caption: confirm year and place]</figcaption></figure>
-    </div>
+    <div class="head"><span class="label">The Early Years</span><div class="cnav"><button type="button" id="eprev" aria-label="Previous photos">←</button><button type="button" id="enext" aria-label="Next photos">→</button></div></div>
+    <div class="reel early" id="ereel" tabindex="0" aria-label="Photos from PHP's early years"></div>
   </div></div>
   <div class="band why"><div class="wrap split" style="align-items:start">
     <div class="prose">
@@ -1088,6 +1088,11 @@ const docs=[["2025","2026/02/2025-PHP-990-Income-Tax-Return-Public.pdf"],["2024"
 document.getElementById('docs').innerHTML=docs.map(d=>`<a class="doc" href="${base+d[1]}" target="_blank" rel="noopener"><div><b>${d[0]}</b><span>IRS Form 990</span></div><i>View PDF ↗</i></a>`).join('');
 const reel=[["abuela","An elderly woman beams in the sunlight"],["mom-kids","A smiling mother holds her sons and their new gifts"],["volunteer-hug","A volunteer hugs an elderly woman, both smiling"],["homes-color","A mother holds her child in the doorway of a new, brightly painted home"],["senior-joy","An elderly woman in a new wheelchair beams and reaches for a volunteer's hand"],["food-smile","A young woman smiles as she receives groceries"],["nicu-wide","A neonatal ward filled with bassinets"],["toy-bags","Boys carry bags of new toys through a crowd"],["family","A father carries his waving daughter on his shoulders beside her grandmother"],["grateful-man","An elderly man presses his hands together in surprise as he receives a gift"],["juayua-girl","A girl waits in line at a community distribution in Juayúa"],["wheelchair-boy","A boy smiles from his new wheelchair as his mother rests a hand on his shoulder"],["here-i-am","A volunteer bends down to talk with an elderly woman"],["high-five","A volunteer trades high fives with two young boys"],["boy-dog","A little boy gently pets a puppy"],["food-carry","A volunteer smiles with an armful of grocery bags"]];
 document.getElementById('reel').innerHTML=reel.map(r=>`<figure><img src="${r[0]}.jpg" alt="${r[1]}" loading="lazy"></figure>`).join('');
+const EARLY=[["early-build","An early PHP team gathers outside a new block home under construction"],["early-blitz","Two smiling volunteers in caps at a busy home build site with block walls going up behind them"],["early-block-build","Two volunteers smile from inside the block walls of a home they are building"],["early-wheelbarrow","A smiling volunteer holds bolt cutters and a trowel beside a new wheelbarrow at a build site"],["early-beans","Two volunteers hold up a sack of donated beans in a warehouse"],["early-hospital-toys","A volunteer hands stuffed animals to a young patient in a hospital bed"],["early-clinic","A doctor listens to a young girl's heartbeat at a medical mission"],["early-hospital-visit","A visitor talks with two doctors on a hospital ward"],["early-kids","A volunteer sits on a bench with four smiling children"],["early-family","A volunteer sits with two young girls outside their home"]];
+const er=document.getElementById('ereel');er.innerHTML=EARLY.map(r=>`<figure><img src="${r[0]}.jpg" alt="${r[1]}" loading="lazy"></figure>`).join('');
+const estep=d=>er.scrollBy({left:d*(er.firstElementChild.offsetWidth+16),behavior:'smooth'});
+document.getElementById('eprev').onclick=()=>estep(-1);document.getElementById('enext').onclick=()=>estep(1);
+er.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();estep(1)}if(e.key==='ArrowLeft'){e.preventDefault();estep(-1)}});
 const rl=document.getElementById('reel');const step=d=>rl.scrollBy({left:d*(rl.firstElementChild.offsetWidth+16),behavior:'smooth'});
 document.getElementById('rprev').onclick=()=>step(-1);document.getElementById('rnext').onclick=()=>step(1);
 rl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
