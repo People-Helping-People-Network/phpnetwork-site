@@ -167,7 +167,6 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .cncard p{color:var(--soft)}
 .cn-logo{display:block;height:44px;width:auto;margin-bottom:4px}
 .cn-link{display:inline-block;margin-top:14px;font-size:15px;font-weight:700;color:var(--title)}
-.frc-logo{display:block;height:36px;width:auto;margin:0 auto 4px}
 form{display:grid;gap:16px}
 label{font-weight:700;font-size:15px;display:grid;gap:8px;color:var(--title)}
 input,textarea{font:inherit;font-size:16px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
@@ -535,12 +534,16 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 .tl:hover b{text-decoration:underline}
 
 /* ---- rating card v2: centered badge layout ---- */
-.frc{max-width:700px!important;display:flex!important;flex-direction:column;align-items:center;text-align:center;gap:8px!important;padding:26px 32px!important;border-left:0!important}
-.frc-stars{gap:5px!important}.frc-stars svg{width:24px!important;height:24px!important}
-.frc>b{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.6vw,32px);line-height:1.1;color:#17324D;margin-top:4px}
-.frc-d{font-size:15px;color:#6B7280;max-width:36em}
-.frc-go{display:inline-block;margin-left:6px;font-weight:700;color:#17324D;white-space:nowrap}
-@media(max-width:760px){.frc{padding:22px 20px!important}.frc-go{display:block;margin:8px 0 0;text-align:center}}
+.frc{max-width:780px!important;display:flex!important;flex-direction:row;align-items:center;text-align:left;gap:26px!important;padding:24px 32px!important;border-left:0!important}
+.frc-logo{display:block;height:54px;width:auto;flex:none}
+.frc-div{align-self:stretch;width:1px;background:var(--line);flex:none}
+.frc-body{display:flex;flex-direction:column;gap:6px;min-width:0}
+.frc-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.frc-stars{gap:4px!important}.frc-stars svg{width:22px!important;height:22px!important}
+.frc-row b{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.4vw,30px);line-height:1.1;color:#17324D}
+.frc-d{display:block;font-size:15px;color:#6B7280}
+.frc-go{display:block;margin-top:6px;font-weight:700;color:#17324D;white-space:nowrap}
+@media(max-width:640px){.frc{flex-direction:column;text-align:center;gap:12px!important;padding:22px 20px!important}.frc-div{display:none}.frc-logo{height:44px}.frc-row{justify-content:center}.frc-go{width:max-content;margin-left:auto;margin-right:auto}}
 
 /* ---- five-stat strip ---- */
 .stats .wrap{grid-template-columns:repeat(5,minmax(0,1fr))!important}
@@ -655,9 +658,11 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
   <div class="floatrate">
     <a class="frc" href="#financials">
       <img class="frc-logo" src="charity-navigator.png" width="480" height="233" alt="Charity Navigator">
-      <span class="frc-stars" data-stars></span>
-      <b>Rated 4 stars</b>
-      <span class="frc-d">Their highest rating, for financial health, accountability and transparency. <span class="frc-go">See our financials →</span></span>
+      <span class="frc-div" aria-hidden="true"></span>
+      <span class="frc-body">
+        <span class="frc-row"><span class="frc-stars" data-stars></span><b>Rated 4 Stars</b></span>
+        <span class="frc-d">Their highest rating, for financial health, accountability and transparency. <span class="frc-go">See Our Financials →</span></span>
+      </span>
     </a>
   </div>
   <div class="band stats" style="padding-bottom:0;padding-top:clamp(36px,4vw,56px)"><div class="wrap" id="statrow"></div></div>
@@ -801,7 +806,7 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
       <div class="cncard">
         <img class="cn-logo" src="charity-navigator.png" width="480" height="233" alt="Charity Navigator" loading="lazy">
         <div class="stars" data-stars></div>
-        <h3 style="font-size:28px">4-star rated</h3>
+        <h3 style="font-size:28px">4-Star Rated</h3>
         <p style="margin-top:10px">The highest rating Charity Navigator gives, for financial health, accountability and transparency.</p>
         <a class="cn-link" href="https://www.charitynavigator.org/ein/161687844" target="_blank" rel="noopener">See our Charity Navigator profile ↗</a>
       </div>
