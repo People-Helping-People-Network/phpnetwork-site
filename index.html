@@ -260,7 +260,14 @@ footer.ft a:hover{color:var(--greend);text-decoration:underline}
 .frate .stars{display:flex;gap:2px}
 .frate .stars svg{width:18px;height:18px}
 .fnews p{color:var(--soft);font-size:15px}
-.soc{display:flex;gap:18px;margin-top:18px;font-weight:600}
+.soc{display:flex;gap:12px;margin-top:18px}
+.socs{display:inline-flex;gap:10px;margin-top:4px}
+.sico{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1.5px solid currentColor;color:var(--title);text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.sico svg{width:20px;height:20px;fill:currentColor}
+.sico svg[fill=none]{fill:none}
+.sico:hover{background:var(--navy);border-color:var(--navy);color:#fff!important}
+footer.ft a.sico,footer.ft a.sico:hover{line-height:1;text-decoration:none}
+footer.ft a.sico:hover{color:#fff!important}
 .fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:22px;font-size:14px;color:var(--soft)}
 .ftop{grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,.9fr) minmax(0,1.4fr)!important}
 .frate span:last-child{white-space:nowrap}
@@ -584,6 +591,8 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 .stab[aria-selected=true]{color:var(--title);border-bottom-color:var(--green)}
 .chip span{opacity:.6;font-weight:600;margin-left:2px}
 .chips[hidden]{display:none!important}
+.mailacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.mailnote{min-height:1.4em;margin:6px 0 0;font-size:15px;color:var(--soft)}
 .whyg{margin-top:clamp(56px,7vw,88px)}
 .wgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:28px}
 .wcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);text-decoration:none;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
@@ -1009,12 +1018,12 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
     <div class="cmail">
       <h2 style="margin:0">Send Us an Email</h2>
       <p style="margin-top:12px">Write to us anytime and a member of our team will get back to you.</p>
-      <a class="btn give" href="mailto:info@phpnetwork.org" style="justify-self:start;margin-top:8px">info@phpnetwork.org</a>
+      <div class="mailacts"><a class="btn give" href="mailto:info@phpnetwork.org">Email Us</a><button type="button" class="btn line" id="copyMail" data-mail="info@phpnetwork.org">Copy Address</button></div><p class="mailnote" id="mailNote" aria-live="polite"></p>
     </div>
     <dl>
       <div><dt>Email</dt><dd><a href="mailto:info@phpnetwork.org">info@phpnetwork.org</a></dd></div>
       <div><dt>Mail</dt><dd>3205 Madison Avenue<br>Indianapolis, IN 46227</dd></div>
-      <div><dt>Follow</dt><dd><a href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener">Facebook</a> &nbsp;·&nbsp; <a href="https://instagram.com/phpnetwork" target="_blank" rel="noopener">Instagram</a></dd></div>
+      <div><dt>Follow</dt><dd><span class="socs"><a class="sico" href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a><a class="sico" href="https://instagram.com/phpnetwork" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="sico" href="https://www.linkedin.com/company/phpnetwork/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 8.9H3.8V20h3.1V8.9zM5.35 3.6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM20.2 13.6c0-3-1.6-4.9-4.2-4.9-1.4 0-2.4.8-2.8 1.5V8.9H10.2V20h3.1v-5.6c0-1.5.6-2.6 2-2.6s1.8 1.1 1.8 2.6V20h3.1v-6.4z"/></svg></a></span></dd></div>
       <div><dt>Newsletter</dt><dd><a href="#follow">Sign Up for Updates</a></dd></div>
     </dl>
   </div></div>
@@ -1048,7 +1057,7 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
     <nav aria-label="Get Involved"><h4>Get Involved</h4><a href="#volunteer">Volunteer</a><a href="#partner">Partner With Us</a><a href="#gala">Servant's Heart Gala</a><a href="#give">Give</a><a href="#follow">Stay Connected</a><a href="#contact">Contact Us</a></nav>
     <div class="fnews">
       <h4>Follow Us</h4>
-            <div class="soc"><a href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener">Facebook</a><a href="https://instagram.com/phpnetwork" target="_blank" rel="noopener">Instagram</a></div>
+            <div class="soc"><a class="sico" href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a><a class="sico" href="https://instagram.com/phpnetwork" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="sico" href="https://www.linkedin.com/company/phpnetwork/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 8.9H3.8V20h3.1V8.9zM5.35 3.6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM20.2 13.6c0-3-1.6-4.9-4.2-4.9-1.4 0-2.4.8-2.8 1.5V8.9H10.2V20h3.1v-5.6c0-1.5.6-2.6 2-2.6s1.8 1.1 1.8 2.6V20h3.1v-6.4z"/></svg></a></div>
     </div>
   </div>
   <div class="fbot">
@@ -1121,6 +1130,7 @@ const rl=document.getElementById('reel');const step=d=>rl.scrollBy({left:d*(rl.f
 document.getElementById('rprev').onclick=()=>step(-1);document.getElementById('rnext').onclick=()=>step(1);
 rl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 const hv=document.getElementById('hopeVid');if(hv)hv.addEventListener('click',()=>{if(hv.classList.contains('on'))return;hv.classList.add('on');hv.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/PiFjovF2wrc?rel=0&autoplay=1&playsinline=1" title="Hope Rises: The People Helping People Network" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'});
+const cm=document.getElementById('copyMail');if(cm)cm.addEventListener('click',async()=>{const m=cm.dataset.mail,n=document.getElementById('mailNote');let ok=false;try{await navigator.clipboard.writeText(m);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=m;document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}cm.textContent=ok?'Copied!':'Copy Address';n.textContent=ok?m+' is copied. Paste it into your email.':'Our address is '+m;setTimeout(()=>{cm.textContent='Copy Address'},2500)});
 const views=['home','about','leadership','financials','impact','stories','involved','connect','contact'];const ALIAS={story:'about'};const ANCH={volunteer:'sec-volunteer',partner:'sec-partner',give:'sec-give',gala:'sec-gala',follow:'sec-follow'};const GROUP={about:'about',leadership:'about',financials:'about',involved:'involved',connect:'involved'};
 const hdr=document.getElementById('hdr');
 let lastY=0;function solid(){const y=Math.max(0,scrollY);if(y>lastY+4&&y>140&&!hdr.classList.contains('open'))hdr.classList.add('hide');else if(y<lastY-4||y<=140)hdr.classList.remove('hide');lastY=y}
