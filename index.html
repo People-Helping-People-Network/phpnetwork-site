@@ -484,6 +484,9 @@ header.open .nav .ddm a{font-size:17px!important}
 .pk-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
 .pk-note{font-size:14px;color:var(--soft)}
 .pk-note b{color:var(--title)}
+.pk-big{margin:18px 0 0;font-size:15px;color:var(--soft)}
+.pk-big b{color:var(--title)}
+.pk-big a{color:var(--title);font-weight:700}
 .pk-r{position:relative;min-height:320px}
 .pk-r img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;transition:opacity .5s ease}
 .pk-r img.on{opacity:1}
@@ -649,8 +652,9 @@ header.open .nav .ddm a{font-size:17px!important}
         <span class="label">What your gift does</span>
         <h2 style="margin-top:10px">See your gift at work</h2>
         <div class="amts" role="group" aria-label="Choose a gift amount" id="amts"></div>
-        <div class="pv" aria-live="polite"><b id="pvAmt">$300</b><p id="pvTxt">funds a scholarship to culinary school</p></div>
-        <div class="pk-act"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" id="pvBtn" target="_blank" rel="noopener">Give $300</a><span class="pk-note"><b>100%</b> of your gift goes directly to our programs.</span></div>
+        <div class="pv" aria-live="polite"><b id="pvAmt">$96</b><p id="pvTxt">transforms a life with the gift of a wheelchair</p></div>
+        <div class="pk-act"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" id="pvBtn" target="_blank" rel="noopener">Give $96</a><span class="pk-note"><b>100%</b> of your gift goes directly to our programs.</span></div>
+        <p class="pk-big"><b>Thinking bigger?</b> Sponsor a container of 100,000+ meals or a church project. <a href="mailto:info@phpnetwork.org?subject=Larger%20gift">Talk with us</a></p>
         <a class="tl" href="#financials"><span class="tl-s" data-stars></span><span><b>4-star rated</b> by Charity Navigator</span></a>
       </div>
       <div class="pk-r" id="pkImgs"></div>
@@ -1008,14 +1012,14 @@ document.getElementById('areas').innerHTML=areas.map(a=>`<span class="prog"><svg
 const feature={tag:"Saturday, February 13, 2027 · Indiana Roof Ballroom",title:"Servant's Heart Award Gala",text:"Join us in Indianapolis for our black-tie evening celebrating people who serve. Tickets, tables and sponsorships are open now.",button:"Tickets & sponsorships",link:"https://phpnetwork.org/gala",photo:"Photo: the Gala",img:"gala",alt:"A speaker addresses a full ballroom of guests at the Servant's Heart Award Gala"};
 const gifts=[["$500","provides 2,000 meals","hunger","Hands holding packs of fortified rice meals"],["$5,000","provides a fresh water well system","water","A child drinks from a clean water tap"],["$12,000","builds a new home for a family","housing","A smiling man stands in the doorway of his new home"]];
 document.querySelectorAll('[data-gifts]').forEach(e=>e.innerHTML=gifts.map(g=>`<div class="gift"><img src="${g[2]}.jpg" alt="${g[3]}" loading="lazy"><b>${g[0]}</b><span>${g[1]}</span></div>`).join(''));
-const GIFTS=[[10,"gives a Bible, the gift of hope","biblia","A man holds a new Bible with his bag of groceries"],[25,"provides a dental exam and cleaning","raj-sood","A doctor examines a young patient at a medical mission"],[75,"provides a breast cancer screening","smile","A woman smiles with her hands raised to her face"],[96,"transforms a life with the gift of a wheelchair","wheelchair-boy","A smiling boy sits in his new wheelchair"],[300,"funds a culinary student's scholarship","market","A woman works at a food stall in the evening light"],[500,"provides 2,000 meals","food-bag","A volunteer hands a bag of groceries to a woman"],[600,"funds an English school student's scholarship","juayua-girl","A schoolgirl in Juayua looks toward the camera"],[1000,"provides 4,000 meals","food-carry","A smiling volunteer carries bags of groceries"],[5000,"provides a fresh water well system for a community","water","A child drinks from a clean water tap"],[12000,"builds a new home for a family","housing","A smiling man stands in the doorway of his new home"],[25000,"sponsors a container providing more than 100,000 meals","hunger","Hands holding packs of fortified rice meals"]];
+const GIFTS=[[25,"provides a dental exam and cleaning","raj-sood","A doctor examines a young patient at a medical mission"],[96,"transforms a life with the gift of a wheelchair","wheelchair-boy","A smiling boy sits in his new wheelchair"],[300,"funds a culinary student's scholarship","market","A woman works at a food stall in the evening light"],[1000,"provides 4,000 meals","food-carry","A smiling volunteer carries bags of groceries"],[5000,"provides a fresh water well system for a community","water","A child drinks from a clean water tap"],[12000,"builds a new home for a family","housing","A smiling man stands in the doorway of his new home"]];
 const money=n=>'$'+n.toLocaleString('en-US');
 document.getElementById('amts').innerHTML=GIFTS.map((g,i)=>`<button type="button" class="amt" data-i="${i}">${money(g[0])}</button>`).join('');
 document.getElementById('pkImgs').innerHTML=GIFTS.map((g,i)=>`<img src="${g[2]}.jpg" alt="${g[3]}" data-i="${i}" loading="lazy">`).join('');
 function pick(i){const g=GIFTS[i];document.getElementById('pvAmt').textContent=money(g[0]);document.getElementById('pvTxt').textContent=g[1];document.getElementById('pvBtn').textContent='Give '+money(g[0]);
 document.querySelectorAll('.amt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));document.querySelectorAll('#pkImgs img').forEach(im=>im.classList.toggle('on',im.dataset.i==i))}
 document.getElementById('amts').addEventListener('click',e=>{const b=e.target.closest('.amt');if(b)pick(+b.dataset.i)});
-pick(4);
+pick(1);
 const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black Tie</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}" target="_blank" rel="noopener">${feature.button}</a></div>${feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
 document.getElementById('feature').innerHTML=fh;
 document.querySelectorAll('[data-feature]').forEach(e=>e.innerHTML=fh);
