@@ -686,6 +686,32 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 .gpop .gx:hover{background:var(--navy);color:#fff}
 @media(max-width:600px){.gpop{left:12px;right:12px;bottom:12px;width:auto;display:grid;grid-template-columns:96px 1fr}.gpop>img{height:100%;min-height:150px}.gpop .gb{padding:14px 44px 14px 14px}.gpop h3{font-size:20px}.gpop p,.gpop .glater,.gpop .gv{display:none}.gpop .gacts .btn{min-height:40px;padding:0 14px;font-size:14px}.gpop .gx{background:transparent;box-shadow:none}}
 @media(prefers-reduced-motion:reduce){.gpop{transition:none}}
+
+/* white opening, navy stats band, rating card floats between them */
+.hero{background:#fff!important;color:var(--ink)!important;padding-bottom:clamp(32px,4vw,52px)!important}
+.hero h1{color:var(--title)!important}
+.hero .lede{color:var(--ink)!important}
+.hero .give{background:var(--navy)!important;color:#fff!important;border-color:var(--navy)!important}
+.hero .line{color:var(--title)!important;border-color:var(--title)!important}
+.hero .line:hover{background:var(--navy)!important;border-color:var(--navy)!important;color:#fff!important}
+.heroimg img{object-position:50% 35%!important}
+header{border-bottom:1px solid var(--line)}
+.floatrate{margin-top:0!important;background:linear-gradient(#fff 50%,var(--navy) 50%)}
+.band.stats{background:var(--navy);padding-top:clamp(22px,2.6vw,34px)!important;padding-bottom:clamp(22px,2.6vw,34px)!important}
+.stats .wrap{background:transparent!important;padding-top:clamp(8px,1vw,14px)!important;padding-bottom:clamp(8px,1vw,14px)!important}
+.stats .stat{border-left-color:rgba(255,255,255,.18)!important}
+.stats .stat b{color:#fff!important}
+.stats .stat span{color:#c9d4e3!important}
+@media(max-width:820px){.stats .wrap>*{border-color:rgba(255,255,255,.18)!important}}
+
+/* Heydi first, smaller video beside its heading */
+.hey{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--tint);border-radius:22px;overflow:hidden}
+.hey>img{width:100%;height:100%;min-height:380px;object-fit:cover;object-position:30% 30%}
+.hey-b{padding:clamp(28px,4vw,52px)}
+.hey-b p{margin-top:16px}
+.vrow{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(48px,6vw,80px)}
+.vrow .video{margin-top:0}
+@media(max-width:820px){.hey,.vrow{grid-template-columns:minmax(0,1fr)}.hey>img{min-height:260px;height:260px}}
 </style>
 
 </head>
@@ -722,7 +748,7 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
         </div>
       </div>
       <div class="heroimg">
-        <img src="hero.jpg" alt="A young girl smiles from behind a wrapped Christmas gift" width="1600" height="844">
+        <img src="girl.jpg" alt="A young girl smiles at the camera" width="1600" height="844">
       </div>
     </div>
   </div>
@@ -762,21 +788,22 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
   </div></div>
 
   <div class="band" style="padding-top:0"><div class="wrap">
-    <div class="head"><div><span class="label">Connection in Action</span><h2 style="margin-top:8px">Watch Hope Rises</h2></div><p class="lede" style="margin:0;max-width:26em">See the people behind the numbers, and the partners who show up for them.</p></div>
-    <button type="button" class="video yt" id="hopeVid" aria-label="Play the Hope Rises video">
-      <img src="https://i.ytimg.com/vi/PiFjovF2wrc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/PiFjovF2wrc/hqdefault.jpg'" alt="" loading="lazy">
-      <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-    </button>
-    <div class="storybox heidi" style="margin-top:24px">
-      <div>
+    <div class="hey">
+      <img src="media/2026/08/featured.jpg" alt="Heydi smiles in front of a photo of her childhood home" loading="lazy">
+      <div class="hey-b">
         <span class="label">Meet Heydi</span>
-        <h2 style="margin-top:12px">From a one-room shack to a bachelor's degree</h2>
-      </div>
-      <div class="prose">
-        <p>Heydi was born blind and grew up in a leaking, one-room metal shack with no running water. Today her family has a safe home, and she is working toward her bachelor's degree on a university scholarship.</p>
+        <h2 style="margin-top:12px">From a one-room tin shelter to a bachelor's degree</h2>
+        <p>Heydi was born blind and grew up in a single leaking room made of tin, with no running water. Today her family has a safe home, and she is working toward her bachelor's degree on a university scholarship.</p>
         <p class="quote" style="font-size:22px">No single gift did that. Many partners, giving over time, did.</p>
         <div class="acts"><a class="btn line arrow" href="heydi/">Read Heydi's Story</a></div>
       </div>
+    </div>
+    <div class="vrow">
+      <div><span class="label">Connection in Action</span><h2 style="margin-top:8px">Watch Hope Rises</h2><p class="lede" style="margin-top:10px">See the people behind the numbers, and the partners who show up for them.</p></div>
+      <button type="button" class="video yt" id="hopeVid" aria-label="Play the Hope Rises video">
+      <img src="https://i.ytimg.com/vi/PiFjovF2wrc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/PiFjovF2wrc/hqdefault.jpg'" alt="" loading="lazy">
+      <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+    </button>
     </div>
   </div></div>
 
