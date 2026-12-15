@@ -8,6 +8,15 @@
 <title>The People Helping People Network</title>
 <meta name="description" content="The People Helping People Network serves families in need through housing, food, healthcare and education. Ordinary gifts, extraordinary impact.">
 <link rel="icon" href="php-mark.png">
+<!-- Link preview (texts, email, social). On launch, change the two URLs below to https://phpnetwork.org/ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The People Helping People Network">
+<meta property="og:title" content="The People Helping People Network">
+<meta property="og:description" content="Ordinary gifts. Extraordinary impact. Homes, meals, healthcare and education for families in need.">
+<meta property="og:url" content="https://people-helping-people-network.github.io/phpnetwork-site/">
+<meta property="og:image" content="https://people-helping-people-network.github.io/phpnetwork-site/hero.jpg">
+<meta property="og:image:alt" content="A young girl peeks over a wrapped gift">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -355,7 +364,7 @@ a.btn[href*="anedot.com/phpnetwork/givehope"]:hover{background:#49A25B!important
 .feature{overflow:hidden}
 .feature:hover .fimg{transform:scale(1.04)}
 .video:hover .play{transform:scale(1.1)}
-.video{cursor:pointer}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .prog:hover{transform:translateY(-2px);border-color:var(--green)}
 .heroimg:hover .rating{transform:translateY(-4px)}
 .storybox:hover,.eq:hover,.cncard:hover{box-shadow:0 18px 40px -24px rgba(23,50,77,.3)}
@@ -594,7 +603,7 @@ header.open .nav .ddm a{font-size:17px!important}
       <div class="dd" data-group="involved"><button class="ddb" type="button" aria-expanded="false">Get Involved</button><div class="ddm"><a href="#volunteer">Volunteer</a><a href="#partner">Partner with us</a><a href="#gala">Servant's Heart Gala</a><a href="#give">Give</a><a href="#connect">Stay connected</a></div></div>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope">Donate</a>
+    <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a>
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -608,7 +617,7 @@ header.open .nav .ddm a{font-size:17px!important}
         <h1>Ordinary gifts.<br>Extraordinary impact.</h1>
         <p class="lede">Everyone has something to give: a skill, an hour, a meal, a relationship or a financial gift. For more than 25 years, PHP has connected those gifts to real needs.</p>
         <div class="acts">
-          <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope">Give today</a>
+          <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Give today</a>
           <a class="btn line arrow" href="#involved">Use your gifts</a>
         </div>
       </div>
@@ -641,7 +650,7 @@ header.open .nav .ddm a{font-size:17px!important}
         <h2 style="margin-top:10px">See your gift at work</h2>
         <div class="amts" role="group" aria-label="Choose a gift amount" id="amts"></div>
         <div class="pv" aria-live="polite"><b id="pvAmt">$300</b><p id="pvTxt">funds a scholarship to culinary school</p></div>
-        <div class="pk-act"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" id="pvBtn">Give $300</a><span class="pk-note"><b>100%</b> of your gift goes directly to our programs.</span></div>
+        <div class="pk-act"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" id="pvBtn" target="_blank" rel="noopener">Give $300</a><span class="pk-note"><b>100%</b> of your gift goes directly to our programs.</span></div>
         <a class="tl" href="#financials"><span class="tl-s" data-stars></span><span><b>4-star rated</b> by Charity Navigator</span></a>
       </div>
       <div class="pk-r" id="pkImgs"></div>
@@ -650,10 +659,8 @@ header.open .nav .ddm a{font-size:17px!important}
 
   <div class="band" style="padding-top:0"><div class="wrap">
     <div class="head"><div><span class="label">Connection in action</span><h2 style="margin-top:8px">Watch Hope Rises</h2></div><p class="lede" style="margin:0;max-width:26em">See the people behind the numbers, and the partners who show up for them.</p></div>
-    <div class="video" role="img" aria-label="Video placeholder for Hope Rises">
-      <img src="homes-flowers.jpg" alt="" loading="lazy">
-      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="vnote">Hope Rises video goes here</span>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/PiFjovF2wrc?rel=0" title="Hope Rises: The People Helping People Network" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
     <div class="storybox heidi" style="margin-top:24px">
       <div>
@@ -663,7 +670,7 @@ header.open .nav .ddm a{font-size:17px!important}
       <div class="prose">
         <p>Heidi was born blind and grew up in a leaking, one-room metal shack with no running water. Today her family has a safe home, and she is working toward her bachelor's degree on a university scholarship.</p>
         <p class="quote" style="font-size:22px">No single gift did that. Many partners, giving over time, did.</p>
-        <div class="acts"><a class="btn line arrow" href="https://phpnetwork.org/heydi/">Read Heidi's story</a></div>
+        <div class="acts"><a class="btn line arrow" href="https://phpnetwork.org/heydi/" target="_blank" rel="noopener">Read Heidi's story</a></div>
       </div>
     </div>
   </div></div>
@@ -679,13 +686,13 @@ header.open .nav .ddm a{font-size:17px!important}
     <div class="ways">
       <div class="way"><img class="wimg" src="volunteer-hug.jpg" alt="A volunteer hugs an elderly woman, both smiling" loading="lazy"><span class="k">Volunteer</span><h3>Use your gifts</h3><p>Bring a skill, an hour or an open heart, close to home or on a trip.</p><a class="btn line arrow" href="#volunteer">Ways to serve</a></div>
       <div class="way"><img class="wimg" src="php-shirt.jpg" alt="A PHP volunteer walks with a boy past a row of brightly painted new homes" loading="lazy"><span class="k">Partner</span><h3>Partner with us</h3><p>Churches, businesses and organizations each bring their own strengths.</p><a class="btn line arrow" href="#partner">How partnering works</a></div>
-      <div class="way"><img class="wimg" src="grateful-man.jpg" alt="An elderly man presses his hands together in surprise as he receives a gift" loading="lazy"><span class="k">Give</span><h3>Give today</h3><p>Financial gifts fund housing, hunger relief, healthcare and education.</p><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope">Donate</a></div>
+      <div class="way"><img class="wimg" src="grateful-man.jpg" alt="An elderly man presses his hands together in surprise as he receives a gift" loading="lazy"><span class="k">Give</span><h3>Give today</h3><p>Financial gifts fund housing, hunger relief, healthcare and education.</p><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a></div>
     </div>
   </div></div>
   <div class="band" style="padding-top:0"><div class="wrap"><div class="feature" id="feature"></div></div></div>
   <div class="band close"><img class="closebg" src="sunset.jpg" alt="" loading="lazy"><div class="wrap">
   <h2>Hope changes<br>everything.</h2>
-  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope">Give today</a>
+  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Give today</a>
 </div></div>
 </section>
 
@@ -715,7 +722,7 @@ header.open .nav .ddm a{font-size:17px!important}
         <b>The Hope Equation</b>
         <span>Real People, Real Change, Real Impact (2025)</span>
         <p>The story of the network, and the framework behind it: housing, hunger relief, healthcare and education, multiplied by faith.</p>
-        <a class="btn line arrow" href="https://www.hoopladigital.com/ebook/The-Hope-Equation-Jeff-Cardwell/18581089">Get the book</a>
+        <a class="btn line arrow" href="https://www.hoopladigital.com/ebook/The-Hope-Equation-Jeff-Cardwell/18581089" target="_blank" rel="noopener">Get the book</a>
       </div>
     </div>
   </div></div>
@@ -821,7 +828,7 @@ header.open .nav .ddm a{font-size:17px!important}
     <p class="lede">Real people, real gifts, real change. Follow one person from where they started to what's true for them now.</p>
   </div></div>
   <div class="band" style="padding-bottom:0"><div class="wrap">
-    <a class="sfeat" href="https://phpnetwork.org/sanvicente/">
+    <a class="sfeat" href="https://phpnetwork.org/sanvicente/" target="_blank" rel="noopener">
       <img src="aerial-after.jpg" alt="Aerial view of a new community of permanent homes surrounded by forest" loading="lazy">
       <span class="sfeat-b"><span class="label">Featured story</span><h2>100 families near a volcano move into safe, new homes</h2><p>In a disaster-prone area of El Salvador, 100 families traded danger for safe, permanent homes, built with partners who showed up for them.</p><span class="sread">Read the story →</span></span>
     </a>
@@ -839,7 +846,7 @@ header.open .nav .ddm a{font-size:17px!important}
   </div></div>
   <div class="band alt"><div class="wrap sclose">
     <h2>Every story here started with a gift.</h2>
-    <div class="acts" style="margin:0"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope">Give today</a><a class="btn line arrow" href="#volunteer">Volunteer</a></div>
+    <div class="acts" style="margin:0"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Give today</a><a class="btn line arrow" href="#volunteer">Volunteer</a></div>
     <div style="flex-basis:100%;margin-top:-20px"><a class="mlink" href="#connect">Or get new stories by email →</a></div>
   </div></div>
 </section>
@@ -890,7 +897,7 @@ header.open .nav .ddm a{font-size:17px!important}
     <p class="lede">Give securely online through Anedot. Every gift funds housing, hunger relief, healthcare and education.</p>
     <div class="hundred"><b>100%</b>of your gift goes directly to our programs.</div>
     <a class="tl" href="#financials"><span class="tl-s" data-stars></span><span><b>4-star rated</b> by Charity Navigator</span></a>
-    <div class="acts"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope">Donate now</a><a class="btn line arrow" href="#gala">Sponsor the gala</a></div>
+    <div class="acts"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate now</a><a class="btn line arrow" href="#gala">Sponsor the gala</a></div>
   </div></div>
 </section>
 
@@ -947,17 +954,15 @@ header.open .nav .ddm a{font-size:17px!important}
     <p class="lede">Questions, partnership ideas, or ready to volunteer? We'd love to hear from you.</p>
   </div></div>
   <div class="band"><div class="wrap split" style="align-items:start">
-    <form id="cform">
-      <label for="cf-name">Name<input id="cf-name" required></label>
-      <label for="cf-email">Email<input id="cf-email" type="email" required></label>
-      <label for="cf-msg">Message<textarea id="cf-msg" required></textarea></label>
-      <button class="btn give" type="submit" style="justify-self:start;border:0;font:inherit;font-weight:700;cursor:pointer">Send message</button>
-      <p class="ok" id="cf-ok" hidden>Preview only. On the live site this form will deliver to info@phpnetwork.org.</p>
-    </form>
+    <div class="cmail">
+      <h2 style="margin:0">Send us an email</h2>
+      <p style="margin-top:12px">Write to us anytime and a member of our team will get back to you.</p>
+      <a class="btn give" href="mailto:info@phpnetwork.org" style="justify-self:start;margin-top:8px">info@phpnetwork.org</a>
+    </div>
     <dl>
       <div><dt>Email</dt><dd><a href="mailto:info@phpnetwork.org">info@phpnetwork.org</a></dd></div>
       <div><dt>Mail</dt><dd>3205 Madison Avenue<br>Indianapolis, IN 46227</dd></div>
-      <div><dt>Follow</dt><dd><a href="https://facebook.com/peoplehelpingpeoplenetwork">Facebook</a> &nbsp;·&nbsp; <a href="https://instagram.com/phpnetwork">Instagram</a></dd></div>
+      <div><dt>Follow</dt><dd><a href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener">Facebook</a> &nbsp;·&nbsp; <a href="https://instagram.com/phpnetwork" target="_blank" rel="noopener">Instagram</a></dd></div>
       <div><dt>Newsletter</dt><dd><a href="#connect">Sign up for updates</a></dd></div>
     </dl>
   </div></div>
@@ -979,7 +984,7 @@ header.open .nav .ddm a{font-size:17px!important}
       <h4><a class="fh" href="#connect">Stay connected →</a></h4>
       <p>Stories and updates from the field, a few times a month.</p>
       <form id="nform"><input id="nf-email" type="email" placeholder="Email address" aria-label="Email address" required><button class="btn give" type="submit">Sign up</button></form>
-            <div class="soc"><a href="https://facebook.com/peoplehelpingpeoplenetwork">Facebook</a><a href="https://instagram.com/phpnetwork">Instagram</a></div>
+            <div class="soc"><a href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener">Facebook</a><a href="https://instagram.com/phpnetwork" target="_blank" rel="noopener">Instagram</a></div>
     </div>
   </div>
   <div class="fbot">
@@ -1001,17 +1006,17 @@ const areas=[["house","Housing","Safe, decent homes built alongside the families
 document.getElementById('areas').innerHTML=areas.map(a=>`<span class="prog"><svg viewBox="0 0 48 48" aria-hidden="true">${ic[a[0]]}</svg>${a[1]}</span>`).join('');
 /* Seasonal feature: change this one object to swap the homepage spotlight */
 const feature={tag:"Saturday, February 13, 2027 · Indiana Roof Ballroom",title:"Servant's Heart Award Gala",text:"Join us in Indianapolis for our black-tie evening celebrating people who serve. Tickets, tables and sponsorships are open now.",button:"Tickets & sponsorships",link:"https://phpnetwork.org/gala",photo:"Photo: the Gala",img:"gala",alt:"A speaker addresses a full ballroom of guests at the Servant's Heart Award Gala"};
-const gifts=[["$1,500","provides 1,500 meals","hunger","Hands holding packs of fortified rice meals"],["$10,000","drills 2 clean water wells","water","A child drinks from a clean water tap"],["$15,000","builds a safe home for a family","housing","A smiling man stands in the doorway of his new home"]];
+const gifts=[["$500","provides 2,000 meals","hunger","Hands holding packs of fortified rice meals"],["$5,000","provides a fresh water well system","water","A child drinks from a clean water tap"],["$12,000","builds a new home for a family","housing","A smiling man stands in the doorway of his new home"]];
 document.querySelectorAll('[data-gifts]').forEach(e=>e.innerHTML=gifts.map(g=>`<div class="gift"><img src="${g[2]}.jpg" alt="${g[3]}" loading="lazy"><b>${g[0]}</b><span>${g[1]}</span></div>`).join(''));
-const GIFTS=[[25,"provides 25 meals for children and families","food-bag","A volunteer hands a bag of groceries to a woman"],[300,"funds a scholarship to culinary school","market","A woman works at a food stall in the evening light"],[1500,"[Impact for $1,500: to confirm]","senior-joy","An elderly woman in a new wheelchair beams and reaches for a volunteer's hand"],[2500,"[Impact for $2,500: to confirm]","newborn","A volunteer laughs as she cradles a newborn baby"],[5000,"[Impact for $5,000: to confirm]","mom-kids","A smiling mother holds her sons and their new gifts"],[10000,"drills 2 clean water wells","water","A child drinks from a clean water tap"],[15000,"builds a safe, permanent home for a family","housing","A smiling man stands in the doorway of his new home"],[25000,"builds a church for a community","biblia","A man holds a new Bible with his bag of groceries"]];
+const GIFTS=[[10,"gives a Bible, the gift of hope","biblia","A man holds a new Bible with his bag of groceries"],[25,"provides a dental exam and cleaning","raj-sood","A doctor examines a young patient at a medical mission"],[75,"provides a breast cancer screening","smile","A woman smiles with her hands raised to her face"],[96,"transforms a life with the gift of a wheelchair","wheelchair-boy","A smiling boy sits in his new wheelchair"],[300,"funds a culinary student's scholarship","market","A woman works at a food stall in the evening light"],[500,"provides 2,000 meals","food-bag","A volunteer hands a bag of groceries to a woman"],[600,"funds an English school student's scholarship","juayua-girl","A schoolgirl in Juayua looks toward the camera"],[1000,"provides 4,000 meals","food-carry","A smiling volunteer carries bags of groceries"],[5000,"provides a fresh water well system for a community","water","A child drinks from a clean water tap"],[12000,"builds a new home for a family","housing","A smiling man stands in the doorway of his new home"],[25000,"sponsors a container providing more than 100,000 meals","hunger","Hands holding packs of fortified rice meals"]];
 const money=n=>'$'+n.toLocaleString('en-US');
 document.getElementById('amts').innerHTML=GIFTS.map((g,i)=>`<button type="button" class="amt" data-i="${i}">${money(g[0])}</button>`).join('');
 document.getElementById('pkImgs').innerHTML=GIFTS.map((g,i)=>`<img src="${g[2]}.jpg" alt="${g[3]}" data-i="${i}" loading="lazy">`).join('');
 function pick(i){const g=GIFTS[i];document.getElementById('pvAmt').textContent=money(g[0]);document.getElementById('pvTxt').textContent=g[1];document.getElementById('pvBtn').textContent='Give '+money(g[0]);
 document.querySelectorAll('.amt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));document.querySelectorAll('#pkImgs img').forEach(im=>im.classList.toggle('on',im.dataset.i==i))}
 document.getElementById('amts').addEventListener('click',e=>{const b=e.target.closest('.amt');if(b)pick(+b.dataset.i)});
-pick(1);
-const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black Tie</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}">${feature.button}</a></div>${feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
+pick(4);
+const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black Tie</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}" target="_blank" rel="noopener">${feature.button}</a></div>${feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
 document.getElementById('feature').innerHTML=fh;
 document.querySelectorAll('[data-feature]').forEach(e=>e.innerHTML=fh);
 const people=[["Jeff Cardwell","Founder & Chairman","Leads the network he started in 2000. A builder by trade, he connects businesses, churches, medical professionals, government leaders and everyday people to real needs."],["David Snell","Secretary · Housing & Community Development","Co-founder and leader of The Fuller Center for Housing, a longtime PHP partner, with more than three decades helping families worldwide get safe, decent housing."],["Rich Van Paris","Treasurer · Finance & Stewardship","A Certified Public Accountant with decades of experience who helps ensure every donation is managed responsibly and put toward lasting impact."],["Dr. Michael Elmore","Board Member · Medicine & Global Health","Has joined PHP medical mission teams in Guatemala since 2003. His work shaped PHP's view that health is tied to housing, clean water and living conditions."],["Sara Marshall","Board Member · Strategy & Technology","First joined PHP at age 11 on the 2000 El Salvador trip. Her career has focused on connecting government, business, technology and people to complex problems."]];
@@ -1022,7 +1027,7 @@ const fmt=d=>{const[y,m,dd]=d.split('-').map(Number);return MON[m-1]+' '+dd+', '
 const surl=u=>'https://phpnetwork.org/'+u+'/';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tagOf=x=>x.f||x.c||'People who give';
-document.getElementById('latest').innerHTML=STORIES.slice(0,3).map(x=>`<a class="scard" href="${surl(x.u)}"><span class="label">${esc(tagOf(x))}</span><h3>${esc(x.t)}</h3><span class="sdate">${fmt(x.d)}</span><span class="sread">Read story →</span></a>`).join('');
+document.getElementById('latest').innerHTML=STORIES.slice(0,3).map(x=>`<a class="scard" href="${surl(x.u)}" target="_blank" rel="noopener"><span class="label">${esc(tagOf(x))}</span><h3>${esc(x.t)}</h3><span class="sdate">${fmt(x.d)}</span><span class="sread">Read story →</span></a>`).join('');
 const TOPICS=['All','Housing','Hunger relief','Healthcare','Education','Disaster relief','Faith','Community'];
 let tab='lives',topic='All',showAll=false;
 function drawStories(){
@@ -1032,9 +1037,9 @@ function drawStories(){
   const chips=document.getElementById('chips');chips.hidden=tab!=='lives';
   chips.innerHTML=TOPICS.map(c=>{const n=c==='All'?inTab.length:inTab.filter(x=>x.c===c).length;return `<button type="button" class="chip" data-c="${c}" aria-pressed="${c===topic}">${c} <span>${n}</span></button>`}).join('');
   const top=list.slice(0,3),rest=list.slice(3);
-  document.getElementById('sphotos').innerHTML=top.map(x=>`<a class="spc" href="${surl(x.u)}"><img src="${x.i}.jpg" alt="" loading="lazy"><span class="spc-b"><span class="label">${esc(tagOf(x))}</span><h3>${esc(x.t)}</h3><span class="sdate">${fmt(x.d)}</span></span></a>`).join('');
+  document.getElementById('sphotos').innerHTML=top.map(x=>`<a class="spc" href="${surl(x.u)}" target="_blank" rel="noopener"><img src="${x.i}.jpg" alt="" loading="lazy"><span class="spc-b"><span class="label">${esc(tagOf(x))}</span><h3>${esc(x.t)}</h3><span class="sdate">${fmt(x.d)}</span></span></a>`).join('');
   const shown=showAll?rest:rest.slice(0,12);let html='',yr='';
-  shown.forEach(x=>{const y=x.d.slice(0,4);if(y!==yr){yr=y;html+=`<div class="syear">${y}</div>`}html+=`<a class="srow" href="${surl(x.u)}"><span class="sdate">${fmt(x.d)}</span><b>${esc(x.t)}</b><span class="stag">${esc(tagOf(x))}</span><i>→</i></a>`});
+  shown.forEach(x=>{const y=x.d.slice(0,4);if(y!==yr){yr=y;html+=`<div class="syear">${y}</div>`}html+=`<a class="srow" href="${surl(x.u)}" target="_blank" rel="noopener"><span class="sdate">${fmt(x.d)}</span><b>${esc(x.t)}</b><span class="stag">${esc(tagOf(x))}</span><i>→</i></a>`});
   document.getElementById('slist').innerHTML=html;
   const more=document.getElementById('smore');more.hidden=showAll||rest.length<=12;more.textContent='Show all '+list.length+' stories';
 }
@@ -1046,7 +1051,7 @@ const ISTATS=[["1,075+","homes built","Safe, permanent homes, built alongside th
 document.getElementById('istats').innerHTML=ISTATS.map(x=>`<div class="istat"><b>${x[0]}</b><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join('');
 const base="https://phpnetwork.org/wp-content/uploads/";
 const docs=[["2025","2026/02/2025-PHP-990-Income-Tax-Return-Public.pdf"],["2024","2025/04/2024-PHP-990-Income-Tax-Return-Public.pdf"],["2023","2025/04/2023-990.pdf"],["2022","2025/04/2022-990.pdf"],["2021","2025/04/2021-990.pdf"],["2020","2025/04/2020-990.pdf"]];
-document.getElementById('docs').innerHTML=docs.map(d=>`<a class="doc" href="${base+d[1]}"><div><b>${d[0]}</b><span>IRS Form 990</span></div><i>View PDF ↗</i></a>`).join('');
+document.getElementById('docs').innerHTML=docs.map(d=>`<a class="doc" href="${base+d[1]}" target="_blank" rel="noopener"><div><b>${d[0]}</b><span>IRS Form 990</span></div><i>View PDF ↗</i></a>`).join('');
 const reel=[["abuela","An elderly woman beams in the sunlight"],["mom-kids","A smiling mother holds her sons and their new gifts"],["volunteer-hug","A volunteer hugs an elderly woman, both smiling"],["homes-color","A mother holds her child in the doorway of a new, brightly painted home"],["senior-joy","An elderly woman in a new wheelchair beams and reaches for a volunteer's hand"],["food-smile","A young woman smiles as she receives groceries"],["nicu-wide","A neonatal ward filled with bassinets"],["toy-bags","Boys carry bags of new toys through a crowd"],["family","A father carries his waving daughter on his shoulders beside her grandmother"],["grateful-man","An elderly man presses his hands together in surprise as he receives a gift"],["juayua-girl","A girl waits in line at a community distribution in Juayúa"],["wheelchair-boy","A boy smiles from his new wheelchair as his mother rests a hand on his shoulder"],["here-i-am","A volunteer bends down to talk with an elderly woman"],["high-five","A volunteer trades high fives with two young boys"],["boy-dog","A little boy gently pets a puppy"],["food-carry","A volunteer smiles with an armful of grocery bags"]];
 document.getElementById('reel').innerHTML=reel.map(r=>`<figure><img src="${r[0]}.jpg" alt="${r[1]}" loading="lazy"></figure>`).join('');
 const rl=document.getElementById('reel');const step=d=>rl.scrollBy({left:d*(rl.firstElementChild.offsetWidth+16),behavior:'smooth'});
@@ -1078,7 +1083,6 @@ f.addEventListener('submit',e=>{const g=id=>document.getElementById(id);
  if(!g('sc-ln').value.trim())return stop(e,g('sc-ln'),'Please enter your last name.');
  err.hidden=true;const has=g('sc-a1').value.trim();f.querySelectorAll('[data-addr]').forEach(i=>i.disabled=!has);
  setTimeout(()=>{g('sc-ok').hidden=false;f.querySelectorAll('[data-addr]').forEach(i=>i.disabled=false)},50)});}
-document.getElementById('cform').addEventListener('submit',e=>{e.preventDefault();document.getElementById('cf-ok').hidden=false});
 }
 </script>
 
