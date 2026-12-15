@@ -165,6 +165,9 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .cncard .stars{display:flex;gap:5px;margin:12px 0}
 .cncard .stars svg{width:28px;height:28px}
 .cncard p{color:var(--soft)}
+.cn-logo{display:block;height:44px;width:auto;margin-bottom:4px}
+.cn-link{display:inline-block;margin-top:14px;font-size:15px;font-weight:700;color:var(--title)}
+.frc-logo{display:block;height:36px;width:auto;margin:0 auto 4px}
 form{display:grid;gap:16px}
 label{font-weight:700;font-size:15px;display:grid;gap:8px;color:var(--title)}
 input,textarea{font:inherit;font-size:16px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
@@ -651,8 +654,9 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 
   <div class="floatrate">
     <a class="frc" href="#financials">
+      <img class="frc-logo" src="charity-navigator.png" width="480" height="233" alt="Charity Navigator">
       <span class="frc-stars" data-stars></span>
-      <b>Rated 4 stars by Charity Navigator</b>
+      <b>Rated 4 stars</b>
       <span class="frc-d">Their highest rating, for financial health, accountability and transparency. <span class="frc-go">See our financials →</span></span>
     </a>
   </div>
@@ -671,7 +675,7 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
         <div class="amts" role="group" aria-label="Choose a gift amount" id="amts"></div>
         <div class="pv" aria-live="polite"><span class="pv-amt" id="pvAmt">$96</span><b id="pvTxt">A wheelchair that changes a life</b></div>
         <div class="pk-act"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" id="pvBtn" target="_blank" rel="noopener">Give $96</a><span class="pk-note"><b>100%</b> of your gift goes directly to our programs.</span></div>
-        <p class="pk-big"><b>Thinking bigger?</b> Sponsor a container of 100,000+ meals or a church project. <a href="mailto:info@phpnetwork.org?subject=Larger%20gift">Talk with us</a></p>
+        <p class="pk-big"><b>Thinking bigger?</b> Larger gifts have helped build hospitals, burn centers, churches and more. <a href="mailto:info@phpnetwork.org?subject=Larger%20gift">Talk with us</a> about a project that fits you.</p>
       </div>
       <div class="pk-r" id="pkImgs"></div>
     </div>
@@ -795,10 +799,11 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
     </div>
     <div>
       <div class="cncard">
-        <span class="tag">Charity Navigator</span>
+        <img class="cn-logo" src="charity-navigator.png" width="480" height="233" alt="Charity Navigator" loading="lazy">
         <div class="stars" data-stars></div>
         <h3 style="font-size:28px">4-star rated</h3>
         <p style="margin-top:10px">The highest rating Charity Navigator gives, for financial health, accountability and transparency.</p>
+        <a class="cn-link" href="https://www.charitynavigator.org/ein/161687844" target="_blank" rel="noopener">See our Charity Navigator profile ↗</a>
       </div>
       <dl style="margin-top:32px">
         <div><dt>Legal Name</dt><dd>The People Helping People Network, Inc.</dd></div>
