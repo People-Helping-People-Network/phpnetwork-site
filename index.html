@@ -368,7 +368,14 @@ a.btn[href*="anedot.com/phpnetwork/givehope"]:hover{background:#49A25B!important
 .feature{overflow:hidden}
 .feature:hover .fimg{transform:scale(1.04)}
 .video:hover .play{transform:scale(1.1)}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.video.yt{width:100%;border:0;padding:0;cursor:pointer;font:inherit}
+.video.yt img{opacity:1}
+.video.yt::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,28,51,.35),rgba(18,28,51,0) 60%);pointer-events:none}
+.video.yt .play{z-index:1}
+.video.on{display:block;cursor:default}
+.video.on::after{display:none}
+@media(max-width:600px){.video.yt .play{width:62px;height:62px}.video.yt .play svg{width:26px;height:26px}}
 .prog:hover{transform:translateY(-2px);border-color:var(--green)}
 .heroimg:hover .rating{transform:translateY(-4px)}
 .storybox:hover,.eq:hover,.cncard:hover{box-shadow:0 18px 40px -24px rgba(23,50,77,.3)}
@@ -710,9 +717,10 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 
   <div class="band" style="padding-top:0"><div class="wrap">
     <div class="head"><div><span class="label">Connection in Action</span><h2 style="margin-top:8px">Watch Hope Rises</h2></div><p class="lede" style="margin:0;max-width:26em">See the people behind the numbers, and the partners who show up for them.</p></div>
-    <div class="video">
-      <iframe src="https://www.youtube-nocookie.com/embed/PiFjovF2wrc?rel=0" title="Hope Rises: The People Helping People Network" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
+    <button type="button" class="video yt" id="hopeVid" aria-label="Play the Hope Rises video">
+      <img src="https://i.ytimg.com/vi/PiFjovF2wrc/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/PiFjovF2wrc/hqdefault.jpg'" alt="" loading="lazy">
+      <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+    </button>
     <div class="storybox heidi" style="margin-top:24px">
       <div>
         <span class="label">Meet Heidi</span>
@@ -1112,6 +1120,7 @@ er.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();es
 const rl=document.getElementById('reel');const step=d=>rl.scrollBy({left:d*(rl.firstElementChild.offsetWidth+16),behavior:'smooth'});
 document.getElementById('rprev').onclick=()=>step(-1);document.getElementById('rnext').onclick=()=>step(1);
 rl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+const hv=document.getElementById('hopeVid');if(hv)hv.addEventListener('click',()=>{if(hv.classList.contains('on'))return;hv.classList.add('on');hv.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/PiFjovF2wrc?rel=0&autoplay=1&playsinline=1" title="Hope Rises: The People Helping People Network" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'});
 const views=['home','about','leadership','financials','impact','stories','involved','connect','contact'];const ALIAS={story:'about'};const ANCH={volunteer:'sec-volunteer',partner:'sec-partner',give:'sec-give',gala:'sec-gala',follow:'sec-follow'};const GROUP={about:'about',leadership:'about',financials:'about',involved:'involved',connect:'involved'};
 const hdr=document.getElementById('hdr');
 let lastY=0;function solid(){const y=Math.max(0,scrollY);if(y>lastY+4&&y>140&&!hdr.classList.contains('open'))hdr.classList.add('hide');else if(y<lastY-4||y<=140)hdr.classList.remove('hide');lastY=y}
