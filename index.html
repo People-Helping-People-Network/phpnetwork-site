@@ -534,16 +534,16 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 .tl:hover b{text-decoration:underline}
 
 /* ---- rating card v2: centered badge layout ---- */
-.frc{max-width:780px!important;display:flex!important;flex-direction:row;align-items:center;text-align:left;gap:26px!important;padding:24px 32px!important;border-left:0!important}
+.frc{width:fit-content;max-width:min(780px,100%)!important;display:flex!important;flex-direction:row;align-items:center;text-align:left;gap:26px!important;padding:24px 32px!important;border-left:0!important}
 .frc-logo{display:block;height:54px;width:auto;flex:none}
 .frc-div{align-self:stretch;width:1px;background:var(--line);flex:none}
 .frc-body{display:flex;flex-direction:column;gap:6px;min-width:0}
-.frc-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.frc-row{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 .frc-stars{gap:4px!important}.frc-stars svg{width:22px!important;height:22px!important}
 .frc-row b{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.4vw,30px);line-height:1.1;color:#17324D}
 .frc-d{display:block;font-size:15px;color:#6B7280}
 .frc-go{display:block;margin-top:6px;font-weight:700;color:#17324D;white-space:nowrap}
-@media(max-width:640px){.frc{flex-direction:column;text-align:center;gap:12px!important;padding:22px 20px!important}.frc-div{display:none}.frc-logo{height:44px}.frc-row{justify-content:center}.frc-go{width:max-content;margin-left:auto;margin-right:auto}}
+@media(max-width:640px){.frc{flex-direction:column;text-align:center;gap:12px!important;padding:22px 20px!important}.frc-div{display:none}.frc-logo{height:44px}.frc-row{align-items:center}.frc-go{width:max-content;margin-left:auto;margin-right:auto}}
 
 /* ---- five-stat strip ---- */
 .stats .wrap{grid-template-columns:repeat(5,minmax(0,1fr))!important}
