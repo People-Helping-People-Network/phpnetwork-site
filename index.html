@@ -203,6 +203,12 @@ dd{margin:2px 0 0;font-size:18px;font-weight:600;color:var(--title)}
 .fdots{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:8px;z-index:2}
 .fdots button{width:9px;height:9px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.55);cursor:pointer;transition:background .2s,width .2s}
 .fdots button[aria-current]{background:#fff;width:22px;border-radius:5px}
+.farr{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.88);color:var(--navy);display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .25s,background .2s,color .2s;box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}
+.farr svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fprev{left:14px}.fnext{right:14px}
+.fshow:hover .farr,.fshow:focus-within .farr{opacity:1}
+.farr:hover{background:var(--navy);color:#fff}
+@media(hover:none){.farr{opacity:1;width:38px;height:38px}}
 @media(max-width:820px){.fshow{aspect-ratio:3/2;min-height:0}}
 .close{position:relative;overflow:hidden;background:#121C33;padding-block:clamp(72px,10vw,140px)}
 .closebg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:60% 40%}
@@ -580,6 +586,8 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
 .sfeat-b{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center;gap:12px}
 .sfeat-b .label{color:#E2C27D!important}
 .sfeat.cheryl{margin-top:clamp(40px,5vw,64px)}
+.sfeat.cheryl img{height:440px;min-height:0}
+@media(max-width:820px){.sfeat.cheryl img{height:340px}}
 .sfeat.cheryl{background:var(--panel);color:var(--ink)}
 .sfeat.cheryl h2{color:var(--title)}
 .sfeat.cheryl p{color:var(--ink)}
@@ -801,7 +809,7 @@ section[data-view]>.band:last-child:not(.alt){padding-bottom:0}
     <div class="head"><div><span class="label">The Early Years</span><h2 style="margin-top:8px">Where it started</h2><p class="lede" style="margin-top:10px;max-width:34em">Builders, doctors and volunteers who said yes to the first trips, and the families who welcomed them.</p></div><div class="cnav"><button type="button" id="eprev" aria-label="Previous photos">←</button><button type="button" id="enext" aria-label="Next photos">→</button></div></div>
     <div class="reel early" id="ereel" tabindex="0" aria-label="Photos from PHP's early years"></div>
     <a class="sfeat cheryl" href="anniversary-trip/">
-      <img src="media/2026/10/featured-anniversary.jpg" alt="Jeff and Cheryl Cardwell celebrating their 42nd anniversary in El Salvador" loading="lazy">
+      <img src="cheryl.jpg" alt="Cheryl Cardwell" style="object-position:50% 8%" loading="lazy">
       <span class="sfeat-b"><span class="label">Where It All Began</span><h2>Before PHP, there was Cheryl</h2><p>In 2000, Cheryl talked Jeff into chaperoning a church youth trip to El Salvador. PHP was born that same year. For their 42nd anniversary, she chose to go back.</p><span class="sread">Read Her Story →</span></span>
     </a>
   </div></div>
@@ -1096,13 +1104,17 @@ function pick(i){const g=GIFTS[i];document.getElementById('pvAmt').textContent=m
 document.querySelectorAll('.amt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));document.querySelectorAll('#pkImgs>*').forEach(im=>im.classList.toggle('on',im.dataset.i==i))}
 document.getElementById('amts').addEventListener('click',e=>{const b=e.target.closest('.amt');if(b)pick(+b.dataset.i)});
 pick(1);
-const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black-tie attire</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}" target="_blank" rel="noopener">${feature.button}</a></div>${feature.slides&&feature.slides.length>1?`<div class="fshow">${feature.slides.map((x,i)=>`<img class="fimg${i?'':' on'}" src="${x[0]}.jpg" alt="${x[1]}"${x[2]?` style="object-position:${x[2]}"`:''} loading="lazy">`).join('')}<div class="fdots">${feature.slides.map((x,i)=>`<button type="button" aria-label="Show photo ${i+1}"${i?'':' aria-current="true"'}></button>`).join('')}</div></div>`:feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
+const fh=`<div class="txt"><span class="tag">${feature.tag}</span><h2 class="serif">${feature.title}</h2><p class="bt">Black-tie attire</p><p>${feature.text}</p><a class="btn give" style="align-self:flex-start;margin-top:8px" href="${feature.link}" target="_blank" rel="noopener">${feature.button}</a></div>${feature.slides&&feature.slides.length>1?`<div class="fshow">${feature.slides.map((x,i)=>`<img class="fimg${i?'':' on'}" src="${x[0]}.jpg" alt="${x[1]}"${x[2]?` style="object-position:${x[2]}"`:''} loading="lazy">`).join('')}<button type="button" class="farr fprev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="farr fnext" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><div class="fdots">${feature.slides.map((x,i)=>`<button type="button" aria-label="Show photo ${i+1}"${i?'':' aria-current="true"'}></button>`).join('')}</div></div>`:feature.img?`<img class="fimg" src="${feature.img}.jpg" alt="${feature.alt}" loading="lazy">`:`<div class="photo">${feature.photo}</div>`}`;
 document.getElementById('feature').innerHTML=fh;
 document.querySelectorAll('[data-feature]').forEach(e=>e.innerHTML=fh);
 document.querySelectorAll('.fshow').forEach(sh=>{const im=[...sh.querySelectorAll('.fimg')],dt=[...sh.querySelectorAll('.fdots button')];let i=0,t=null,hold=false;const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const go=n=>{i=(n+im.length)%im.length;im.forEach((x,k)=>x.classList.toggle('on',k===i));dt.forEach((d,k)=>k===i?d.setAttribute('aria-current','true'):d.removeAttribute('aria-current'))};
 const run=()=>{clearInterval(t);if(!rm)t=setInterval(()=>{if(!hold&&!document.hidden)go(i+1)},5000)};
 dt.forEach((d,k)=>d.addEventListener('click',e=>{e.preventDefault();go(k);run()}));
+const pv=sh.querySelector('.fprev'),nx=sh.querySelector('.fnext');if(pv)pv.addEventListener('click',e=>{e.preventDefault();go(i-1);run()});if(nx)nx.addEventListener('click',e=>{e.preventDefault();go(i+1);run()});
+let sx=null,sy=null;sh.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});
+sh.addEventListener('touchend',e=>{if(sx===null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){go(dx<0?i+1:i-1);run()}sx=null},{passive:true});
+sh.tabIndex=0;sh.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(i-1);run()}else if(e.key==='ArrowRight'){go(i+1);run()}});
 sh.addEventListener('mouseenter',()=>hold=true);sh.addEventListener('mouseleave',()=>hold=false);run()});
 const people=[["Jeff Cardwell","Founder & Chairman","Leads the network he started in 2000. A builder by trade, he connects businesses, churches, medical professionals, government leaders and everyday people to real needs."],["David Snell","Secretary · Housing & Community Development","Co-founder and leader of The Fuller Center for Housing, a longtime PHP partner, with more than three decades helping families worldwide get safe, decent housing."],["Rich Van Paris, CPA","Treasurer · Finance & Stewardship","A Certified Public Accountant with decades of experience who helps ensure every donation is managed responsibly and put toward lasting impact."],["Michael Elmore, M.D.","Board Member · Medicine & Global Health","Has joined PHP medical mission teams in Guatemala since 2003. His work shaped PHP's view that health is tied to housing, clean water and living conditions."],["Sara Marshall, J.D.","Board Member · Strategy & Technology","First joined PHP at age 11 on the 2000 El Salvador trip. Her career has focused on connecting government, business, technology and people to complex problems."]];
 document.getElementById('people').innerHTML=people.map(p=>`<div class="person"><h3>${p[0]}</h3><p class="role">${p[1]}</p><p>${p[2]}</p></div>`).join('');
