@@ -253,9 +253,6 @@ footer.ft a:hover{color:var(--greend);text-decoration:underline}
 .frate .stars{display:flex;gap:2px}
 .frate .stars svg{width:18px;height:18px}
 .fnews p{color:var(--soft);font-size:15px}
-#nform{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-#nform input{flex:1 1 140px;min-height:48px;border-radius:999px;padding:0 18px}
-#nform .btn{flex:none}
 .soc{display:flex;gap:18px;margin-top:18px;font-weight:600}
 .fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:22px;font-size:14px;color:var(--soft)}
 .ftop{grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) minmax(0,.9fr) minmax(0,1.4fr)!important}
@@ -484,6 +481,21 @@ header.open .nav .ddm a{font-size:17px!important}
 .pk-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
 .pk-note{font-size:14px;color:var(--soft)}
 .pk-note b{color:var(--title)}
+.fbar-w{padding:8px 0 56px}
+.fbar{background:var(--navy);color:#fff;border-radius:20px;padding:28px 32px;display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.4fr);gap:20px 32px;align-items:center}
+.fbar h2{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1;margin:0;color:#fff}
+.fbar .fb-sub{margin:6px 0 0;font-size:15px;color:rgba(255,255,255,.78)}
+.fbar form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:10px}
+.fbar input{width:100%;min-height:48px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:inherit;font-size:15px;padding:0 18px}
+.fbar input::placeholder{color:rgba(255,255,255,.7)}
+.fbar input:focus{outline:2px solid var(--green);outline-offset:1px;border-color:transparent}
+.fbar button{min-height:48px;border-radius:999px;border:0;background:#fff;color:var(--navy);font:inherit;font-weight:700;padding:0 24px;cursor:pointer}
+.fbar button:hover{background:var(--tint)}
+.fbar .fb-msg{grid-column:1/-1;margin:0;font-size:14px;color:#fff}
+.fbar .fb-msg.err{color:#ffd9d9}
+.fbar .fb-hp{position:absolute;left:-5000px}
+@media(max-width:1100px){.fbar{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.fbar{padding:24px 20px}.fbar form{grid-template-columns:minmax(0,1fr)}}
 .pk-big{margin:18px 0 0;font-size:15px;color:var(--soft)}
 .pk-big b{color:var(--title)}
 .pk-big a{color:var(--title);font-weight:700}
@@ -975,6 +987,20 @@ header.open .nav .ddm a{font-size:17px!important}
 
 
 
+<section class="fbar-w" aria-label="Newsletter signup"><div class="wrap">
+  <div class="fbar">
+    <div><h2>Follow the impact</h2><p class="fb-sub">Stories and updates from the field, a few times a month.</p></div>
+    <form id="fbform" action="https://phpnetwork.us7.list-manage.com/subscribe/post?u=50758c41d2f925db5d8de66f3&amp;id=9e56a2808d" method="post" target="_blank" novalidate>
+      <input id="fb-fn" name="MERGE1" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
+      <input id="fb-ln" name="MERGE2" placeholder="Last name" aria-label="Last name" autocomplete="family-name" required>
+      <input id="fb-em" name="MERGE0" type="email" placeholder="Email" aria-label="Email address" autocomplete="email" required>
+      <input id="fb-mo" name="MERGE5" type="tel" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel" inputmode="tel" required>
+      <button type="submit">Sign up</button>
+      <div class="fb-hp" aria-hidden="true"><input type="text" name="b_50758c41d2f925db5d8de66f3_9e56a2808d" tabindex="-1" value=""></div>
+      <p class="fb-msg" id="fb-msg" role="status" hidden></p>
+    </form>
+  </div>
+</div></section>
 <footer class="ft"><div class="wrap">
   <div class="ftop">
     <div class="fbrand">
@@ -987,7 +1013,6 @@ header.open .nav .ddm a{font-size:17px!important}
     <div class="fnews">
       <h4><a class="fh" href="#connect">Stay connected →</a></h4>
       <p>Stories and updates from the field, a few times a month.</p>
-      <form id="nform"><input id="nf-email" type="email" placeholder="Email address" aria-label="Email address" required><button class="btn give" type="submit">Sign up</button></form>
             <div class="soc"><a href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener">Facebook</a><a href="https://instagram.com/phpnetwork" target="_blank" rel="noopener">Instagram</a></div>
     </div>
   </div>
@@ -1077,7 +1102,13 @@ document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{h
 addEventListener('keydown',e=>{if(e.key==='Escape'&&hdr.classList.contains('open')){hdr.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
 addEventListener('scroll',solid,{passive:true});
 addEventListener('hashchange',route);route();
-document.getElementById('nform').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sc-em').value=document.getElementById('nf-email').value.trim();location.hash='connect';setTimeout(()=>document.getElementById('sc-mo').focus(),60)});
+{const f=document.getElementById('fbform'),m=document.getElementById('fb-msg'),g=id=>document.getElementById(id);
+f.addEventListener('submit',e=>{const bad=(el,t)=>{e.preventDefault();m.textContent=t;m.className='fb-msg err';m.hidden=false;el.focus()};
+ if(!g('fb-fn').value.trim())return bad(g('fb-fn'),'Please enter your first name.');
+ if(!g('fb-ln').value.trim())return bad(g('fb-ln'),'Please enter your last name.');
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(g('fb-em').value.trim()))return bad(g('fb-em'),'Please enter a valid email address.');
+ if(g('fb-mo').value.replace(/\D/g,'').length<10)return bad(g('fb-mo'),'Please enter a mobile number, including area code.');
+ m.textContent='Thank you. Mailchimp opened a new tab to confirm your signup.';m.className='fb-msg';m.hidden=false;});}
 {const f=document.getElementById('scform'),err=document.getElementById('sc-err');
 const stop=(e,el,msg)=>{e.preventDefault();err.textContent=msg;err.hidden=false;el.focus()};
 f.addEventListener('submit',e=>{const g=id=>document.getElementById(id);
