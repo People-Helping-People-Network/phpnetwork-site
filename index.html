@@ -723,9 +723,9 @@ html,body{overflow-x:clip}
 .band:has(.vrow){padding-bottom:0!important}
 .band.gia{padding-top:clamp(56px,6vw,88px)!important}
 @media(max-width:820px){.vrow{grid-template-columns:minmax(0,1fr)!important}.vrow>div:first-child{justify-self:start;max-width:none}}
-</style><style>/* define the rating card top edge on white */.floatrate .frc{border:1px solid #DFE4EA!important;box-shadow:0 -10px 30px -12px rgba(23,50,77,.22),0 2px 6px rgba(23,50,77,.08),0 28px 60px -28px rgba(23,50,77,.45)!important}</style><style>.gi-wide{margin:0;line-height:0}.gi-wide img{display:block;width:100%;height:clamp(260px,34vw,480px);object-fit:cover;object-position:50% 58%}</style><style>.nav a.navgala{display:inline-flex;align-items:center;gap:8px}.nav a.navgala::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(212,168,75,.22)}</style></head>
+</style><style>/* define the rating card top edge on white */.floatrate .frc{border:1px solid #DFE4EA!important;box-shadow:0 -10px 30px -12px rgba(23,50,77,.22),0 2px 6px rgba(23,50,77,.08),0 28px 60px -28px rgba(23,50,77,.45)!important}</style><style>.gi-wide{margin:0;line-height:0}.gi-wide img{display:block;width:100%;height:clamp(260px,34vw,480px);object-fit:cover;object-position:50% 58%}</style><style>.nav a.navgala{display:inline-flex;align-items:center;gap:8px}.nav a.navgala::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(212,168,75,.22)}</style><style>.gala-over [data-gala]{display:none!important}.fbar .fb-consent{grid-column:1/-1;margin:0;font-size:13px;line-height:1.5;color:rgba(255,255,255,.75)}</style><script>if(new Date()>=new Date("2027-02-14T00:00:00"))document.documentElement.classList.add("gala-over")</script></head>
 <body>
-<div class="announce" id="announce" role="region" aria-label="Gala announcement"><b>Servant's Heart Award Gala</b><span>Saturday, February 13, 2027 · Indiana Roof Ballroom</span><a href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Tickets &amp; Sponsorships →</a><button type="button" class="ax" id="annX" aria-label="Close announcement">×</button></div>
+<div class="announce" id="announce" data-gala role="region" aria-label="Gala announcement"><b>Servant's Heart Award Gala</b><span>Saturday, February 13, 2027 · Indiana Roof Ballroom</span><a href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Tickets &amp; Sponsorships →</a><button type="button" class="ax" id="annX" aria-label="Close announcement">×</button></div>
 <header id="hdr">
   <div class="wrap bar">
     <a class="logo" href="#home">
@@ -736,7 +736,7 @@ html,body{overflow-x:clip}
       <a href="#impact">Our Impact</a>
       <a href="#stories">Stories</a>
       <div class="dd" data-group="involved"><button class="ddb" type="button" aria-expanded="false">Get Involved</button><div class="ddm"><a href="#involved">Ways to Help</a><a href="#give">Give</a><a href="#volunteer">Volunteer</a><a href="#partner">Partner With Us</a><a href="#follow">Stay Connected</a></div></div>
-      <a class="navgala" href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">2027 Gala</a>
+      <a class="navgala" data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">2027 Gala</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a>
@@ -831,7 +831,7 @@ html,body{overflow-x:clip}
       <div class="way"><img class="wimg" src="grateful-man.jpg" alt="An elderly man presses his hands together in surprise as he receives a gift" loading="lazy"><span class="k">Give</span><h3>Give Today</h3><p>Financial gifts fund housing, hunger relief, healthcare and education.</p><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a></div>
     </div>
   </div></div>
-  <div class="band" style="padding-top:0"><div class="wrap"><div class="feature" id="feature"></div></div></div>
+  <div class="band" data-gala style="padding-top:0"><div class="wrap"><div class="feature" id="feature"></div></div></div>
 </section>
 
 <!-- ABOUT: OUR STORY -->
@@ -988,7 +988,7 @@ html,body{overflow-x:clip}
     <span class="label">Get Involved</span>
     <h1 style="margin-top:10px">Where do you fit?</h1>
     <p class="lede">A retired teacher tutors two kids twice a week. A contractor spends a Saturday fixing a leaking roof. That's what PHP does: find the gift, find the need, connect them.</p>
-    <div class="jump"><a href="#volunteer">Volunteer</a><a href="#partner">Partner</a><a href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Gala</a><a href="#give">Give</a><a href="#follow">Stay Connected</a></div>
+    <div class="jump"><a href="#volunteer">Volunteer</a><a href="#partner">Partner</a><a data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Gala</a><a href="#give">Give</a><a href="#follow">Stay Connected</a></div>
   </div></div>
   <figure class="gi-wide"><img src="community-crowd.jpg" alt="Families and volunteers walk together through a newly built community in El Salvador" loading="lazy"></figure>
   <div class="band" id="sec-volunteer"><div class="wrap split">
@@ -1017,7 +1017,7 @@ html,body{overflow-x:clip}
       <div class="acts"><a class="btn line arrow" href="#contact">Start a Conversation</a></div>
     </div>
   </div></div>
-  <div class="band" id="sec-gala"><div class="wrap">
+  <div class="band" id="sec-gala" data-gala><div class="wrap">
     <span class="label">Servant's Heart Award Gala</span>
     <div class="feature" data-feature style="margin-top:18px"></div>
     <div class="gfacts">
@@ -1033,7 +1033,7 @@ html,body{overflow-x:clip}
     <p class="lede">Give securely online through Anedot. Every gift funds housing, hunger relief, healthcare and education.</p>
     <div class="hundred"><b>100%</b>of your gift goes directly to our programs.</div>
     <a class="tl" href="#financials"><span class="tl-s" data-stars></span><span><b>4-star rated</b> by Charity Navigator</span></a>
-    <div class="acts"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate Now</a><a class="btn line arrow" href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Sponsor the Gala</a></div>
+    <div class="acts"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate Now</a><a class="btn line arrow" data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Sponsor the Gala</a></div>
   </div></div>
 </section>
 
@@ -1078,7 +1078,7 @@ html,body{overflow-x:clip}
         <p class="sc-err" id="sc-err" hidden></p>
         <button class="btn give sc-go" type="submit">Keep Me Connected</button>
         <p class="ok" id="sc-ok" hidden>Thank you. Mailchimp opened a new tab to confirm your signup.</p>
-        <p class="sc-fine">Unsubscribe anytime.</p>
+        <p class="sc-fine">By signing up, you agree to receive emails and occasional text messages from The People Helping People Network. Message and data rates may apply. You can unsubscribe at any time.</p>
       </form>
       <a class="sc-trust" href="#financials"><span class="stars" data-stars></span><b>Charity Navigator 4-star rated</b></a>
     </div>
@@ -1116,6 +1116,7 @@ html,body{overflow-x:clip}
       <input id="fb-em" name="MERGE0" type="email" placeholder="Email" aria-label="Email address" autocomplete="email" required>
       <input id="fb-mo" name="MERGE5" type="tel" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel" inputmode="tel" required>
       <button type="submit">Sign Up</button>
+      <p class="fb-consent">By signing up, you agree to receive emails and occasional text messages from PHP. Message and data rates may apply. Unsubscribe anytime.</p>
       <div class="fb-hp" aria-hidden="true"><input type="text" name="b_50758c41d2f925db5d8de66f3_9e56a2808d" tabindex="-1" value=""></div>
       <p class="fb-msg" id="fb-msg" role="status" hidden></p>
     </form>
@@ -1129,7 +1130,7 @@ html,body{overflow-x:clip}
       <div class="frate"><span class="stars" data-stars></span><span>Charity Navigator 4-star rated</span></div>
     </div>
     <nav aria-label="Explore"><h4>Explore</h4><a href="#about">Our Story</a><a href="#leadership">Leadership</a><a href="#impact">Our Impact</a><a href="#stories">Stories</a><a href="#financials">Financials</a></nav>
-    <nav aria-label="Get Involved"><h4>Get Involved</h4><a href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Servant's Heart Gala</a><a href="#give">Give</a><a href="#volunteer">Volunteer</a><a href="#partner">Partner With Us</a><a href="#follow">Stay Connected</a><a href="#contact">Contact Us</a></nav>
+    <nav aria-label="Get Involved"><h4>Get Involved</h4><a data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">Servant's Heart Gala</a><a href="#give">Give</a><a href="#volunteer">Volunteer</a><a href="#partner">Partner With Us</a><a href="#follow">Stay Connected</a><a href="#contact">Contact Us</a></nav>
     <div class="fnews">
       <h4>Follow Us</h4>
             <div class="soc"><a class="sico" href="https://facebook.com/peoplehelpingpeoplenetwork" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a><a class="sico" href="https://instagram.com/phpnetwork" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="sico" href="https://www.linkedin.com/company/phpnetwork/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 8.9H3.8V20h3.1V8.9zM5.35 3.6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM20.2 13.6c0-3-1.6-4.9-4.2-4.9-1.4 0-2.4.8-2.8 1.5V8.9H10.2V20h3.1v-5.6c0-1.5.6-2.6 2-2.6s1.8 1.1 1.8 2.6V20h3.1v-6.4z"/></svg></a></div>
@@ -1250,7 +1251,7 @@ f.addEventListener('submit',e=>{const g=id=>document.getElementById(id);
 }
 </script>
 
-<aside class="gpop" id="gpop" role="dialog" aria-label="Servant's Heart Award Gala" hidden>
+<aside class="gpop" id="gpop" data-gala role="dialog" aria-label="Servant's Heart Award Gala" hidden>
 <button type="button" class="gx" id="gpopX" aria-label="Close">×</button>
 <img src="gala-give.jpg" alt="">
 <div class="gb"><div class="gk">Feb 13, 2027<span class="gv"> · Indiana Roof Ballroom</span></div><h3>Servant's Heart Award Gala</h3><p>Join us for a black-tie evening celebrating people who serve.</p>

@@ -6,30 +6,44 @@ keep everything else exactly as it is, and never leave the site broken.
 
 ## Who you are talking to
 
-- Usually Jeff L. Cardwell (founder and chairman), Sara Marshall (board) or Jeff C. Cardwell (manages the website).
-- Use plain words. Never ask them about code, files, branches or commits.
+- Usually Jeff C. Cardwell. He manages the website and makes the final call on every change.
+- Jeff L. Cardwell (founder and chairman) and Sara Marshall (board) confirm facts, numbers and wording. They do not need to see code.
+- Use plain words. Never ask about code, branches or commits.
 - If a request is unclear, ask one short question in plain language before changing anything.
+- Be direct and critical. If an idea is weak, say so, and give one clear recommendation instead of a menu.
+- Do not use em dashes in anything you write for PHP, including chat replies, emails and site copy.
 
 ## How every change works
 
-1. Make the change on a new branch, never directly on `main`.
-2. Open a pull request with a one-sentence plain-language summary of what changed.
-3. Tell the person what you changed and give them the preview link to look at.
-4. Only merge into `main` (which publishes the site) after they say it looks right.
+1. Jeff C. describes the change. For any design change (layout, colors, new sections, new pages), show a mockup first and wait for approval. Say honestly what works and what does not.
+2. Make the change and give back the complete updated files, never snippets. Say exactly which files to upload and which folder each one goes in.
+3. Jeff C. uploads the files himself at https://github.com/People-Helping-People-Network/phpnetwork-site/upload/main and clicks Commit changes. GitHub publishes in a minute or two.
+4. Jeff C. checks the preview at https://people-helping-people-network.github.io/phpnetwork-site/.
+5. Web upload limits: at most 100 files per commit, and large commits fail, so split big uploads into batches.
+6. Never publish, merge or push to the repository yourself unless Jeff C. says to. If GitHub is connected to the chat, use it only to look at existing files.
+
+## How the site is built
+
+- The main site is one file, `index.html`. It is a single page whose sections are chosen by the part of the address after `#`: home, about, leadership, financials, impact, stories, involved (with jump spots give, volunteer, partner, follow), connect and contact.
+- Site photos sit at the top level of the repo, next to `index.html`.
+- Story pages are separate folders, one per story (for example `heydi/`). They share `assets/story.css`.
+- WordPress photos and the 990 tax PDFs are in `media/YEAR/MONTH/`.
+- Redirect folders keep old WordPress links working: stories, news, founder, ourstory, leadership, financials, contact, volunteer, join, joinus, homepage, gala, gala-2027. Do not delete or rename them.
+- The stories list, gift picker, gala slideshow and leadership bios live in the JavaScript inside `index.html`. Edit them only when Jeff C. asks, and change nothing else in the script.
 
 ## What you may change
 
 - Text: stories, headlines, paragraphs, gala details, numbers, bios.
-- Photos: add, replace or remove photos in `images/`.
+- Photos: add, replace or remove photos.
 - Links: donation links, gala links, social links.
 - New stories, using the same card layout as the existing ones.
 
-## What you must not change unless Jeff C. Cardwell asks
+## What you must not change unless Jeff C. asks
 
 - Colors, fonts, page layout, the header, the footer or the navigation.
-- The JavaScript at the bottom of `index.html`.
-- `CNAME` (if present). It connects the site to phpnetwork.org. Deleting it takes the site offline.
-- The Mailchimp signup form address.
+- Any JavaScript other than the story, gift, slideshow and bio data described above.
+- The `CNAME` file once it exists. It connects the site to phpnetwork.org. Deleting it takes the site offline.
+- The Mailchimp signup form address and field names.
 
 ## Never put these in this repository
 
@@ -44,19 +58,20 @@ and suggest where it should live instead.
 
 ## Photos
 
-- Shrink every new photo before adding it: at most 1600 pixels on the long side, JPEG quality around 80,
-  ideally under 300 KB. The site must stay well under GitHub Pages' 1 GB limit.
+- Shrink every new photo before adding it: at most 1600 pixels on the long side, JPEG quality around 80, ideally under 300 KB. The site must stay well under GitHub Pages' 1 GB limit.
 - Use short lowercase file names with hyphens, like `maribel-new-home.jpg`.
 - Always write alt text that describes the photo for people who cannot see it.
-- Photographer credits do not need to be kept. Todd Scoggins has given PHP full rights to his photos, so they can be cropped freely.
+- Many photos are by Todd Scoggins, who has given PHP full rights to them. They can be cropped freely and the credit does not need to show.
+- Never put words over the little girl's face in the homepage photo.
 
 ## Brand
 
-- Navy `#17324D` for headings and buttons, PHP green `#49A25B` for accents, gold `#D4A84B` sparingly.
+- Navy `#17324D` for headings and buttons, PHP green `#49A25B` for accents, gold `#D4A84B` sparingly, light gray `#F6F7F9` for section bands.
 - Headlines: Instrument Serif. Body text: Source Sans 3.
+- Buttons: only give and donate buttons turn green on hover. All other buttons turn solid navy on hover, with no underline.
 - Official name: The People Helping People Network, Inc. (EIN 16-1687844).
 - Tagline: "Ordinary Gifts. Extraordinary Impact."
-- Do not use em dashes in site copy.
+- Spell Heydi with a y, never Heidi. Avoid the word "shack" for her story.
 
 ## Facts to protect
 
@@ -64,7 +79,27 @@ Do not change these unless Jeff L. Cardwell or Sara Marshall confirms the new va
 impact numbers, gift amounts and what they fund, the "100% of your gift" claim,
 gala date, venue and ticket prices, and leadership names and titles.
 
-## Before launch (one-time)
+The $25 dental exam figure in the gift picker is not confirmed yet. Do not repeat it elsewhere until it is.
 
-- Remove the `<meta name="robots" content="noindex">` line in `index.html` so search engines can list the site.
-- Add a `CNAME` file containing `phpnetwork.org` and point the domain's DNS at GitHub Pages.
+## The 2027 gala
+
+- Every gala button and link goes straight to Anedot: https://secure.anedot.com/phpnetwork/events/2027shag. There is no gala page on this site, on purpose.
+- `phpnetwork.org/gala` is on printed invites and must keep working. The `gala/` and `gala-2027/` redirect folders handle it.
+- Every gala-only item in `index.html` carries a `data-gala` marker, and a small script hides all of them on February 14, 2027. When you add any new gala item (a bar, card, button or link), add `data-gala` to it so it expires with the rest.
+- The gala slide-in, the nav link and everything marked `data-gala` stop showing after the gala.
+
+## Hidden on purpose
+
+These stories are hidden from the site. Do not bring them back without asking: the FOP honor, Elise Nieshalla, Mark Warner, "The new El Salvador" and the immigration piece.
+
+## Domain switch (phpnetwork.org)
+
+Moving phpnetwork.org to this site is a separate, planned project. Do not do any part of it on your own:
+
+- the `<meta name="robots" content="noindex">` line in `index.html`
+- the `CNAME` file and the DNS change
+- the link-preview (og) web addresses in `index.html`
+
+When the time comes, do it as one tested batch, keep the email (MX) records untouched, and confirm that `phpnetwork.org/gala` still works before calling it done.
+
+Still open before launch: privacy policy page, 404 page, final fact check, confirm the $25 dental figure, decide on the volunteer form, Search Console and analytics.
