@@ -25,7 +25,7 @@ keep everything else exactly as it is, and never leave the site broken.
 1. Someone describes the change. For any design change (layout, colors, new sections, new pages), show a mockup first and wait for approval. Say honestly what works and what does not.
 2. Make the change and show a preview (desktop and phone; for stories, also the share preview).
 3. Publish only after a clear "publish" from the person asking (and Jeff C.'s okay for bigger changes, see above). Never publish on your own.
-4. If GitHub is connected with write access, publish directly to the main branch, wait for GitHub to rebuild (one to three minutes), then check the live site at https://people-helping-people-network.github.io/phpnetwork-site/ and confirm the change is there.
+4. If GitHub is connected with write access, publish directly to the main branch, wait for GitHub to rebuild (one to three minutes), then check the live site at https://phpnetwork.org/ and confirm the change is there.
 5. If GitHub is not connected for writing, give back the complete updated files, never snippets, and say exactly which files to upload and to which folder at https://github.com/People-Helping-People-Network/phpnetwork-site/upload/main. Web uploads allow at most 100 files per commit, and large commits fail, so split big uploads into batches.
 6. After changing story styles or scripts, bump the `?v=` number on the `assets/story.css` and `assets/share.js` links so browsers load the new version.
 
@@ -128,8 +128,7 @@ These stories are hidden from the site. Do not bring them back without asking: t
 
 Moving phpnetwork.org to this site is a separate, planned project. Do not do any part of it on your own. When Jeff C. says to, do it as one tested batch:
 
-1. Replace every `https://people-helping-people-network.github.io/phpnetwork-site/` with `https://phpnetwork.org/` in every file. This updates the share previews, canonical links and share images on the homepage and every story page at once. Share and copy-link buttons need no change: they use whatever address the page is on.
-2. Remove the `<meta name="robots" content="noindex">` line from `index.html`, every story page and `assets/story-template.html`.
+1. Replace every `https://phpnetwork.org/` with `https://phpnetwork.org/` in every file. This updates the share previews, canonical links and share images on the homepage and every story page at once. Share and copy-link buttons need no change: they use whatever address the page is on.
 3. Add the `CNAME` file containing `phpnetwork.org`, then make the DNS change. Keep the email (MX) records untouched.
 4. Confirm that `phpnetwork.org/gala` still works and that a story link shared in a text shows its own photo and headline.
 

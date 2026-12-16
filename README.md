@@ -2,7 +2,7 @@
 
 The website for The People Helping People Network, Inc.
 
-- **Preview address:** https://people-helping-people-network.github.io/phpnetwork-site/
+- **Preview address:** https://phpnetwork.org/
 - **Live address (after launch):** https://phpnetwork.org
 - **Hosting:** GitHub Pages, published from the `main` branch.
 
