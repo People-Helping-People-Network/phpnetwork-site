@@ -92,11 +92,12 @@ and suggest where it should live instead.
 
 ## Brand
 
-- Gold `#D4A84B` sparingly (stars, the gala dot). Light gray `#F6F7F9` for section bands.
+- Gold (`#D4A84B` and its darker text shade `#8A6A22`) is reserved for the gala only: the gala menu dot, the gala date lines and the gala card. Never use gold for anything else. Rating stars are PHP Green.
+- Light gray `#F6F7F9` for section bands.
 - Headlines: Instrument Serif. Body text: Source Sans 3.
 - Colors have fixed jobs:
   - Navy `#17324D`: headlines, body text, navigation, secondary (outlined) buttons and the big bands.
-  - Action Green `#368046`: every primary action button (Donate, Give, Get Tickets, Sign Up, Email Us, Tell Us About You) and selected states (chosen gift amount, active story filter). Hover goes to dark green `#2B6B3B`.
+  - Action Green `#368046`: every primary action button (Donate, Give, Get Tickets, Sign Up, Email Us, Tell Us About You) and selected states (chosen gift amount, active story filter). Hover goes to dark green `#2B6B3B`. Exception: when a give button sits beside outlined buttons (hero, Get Involved cards, paired button rows), add the class `quiet` so it is outlined navy like its neighbors and fills Action Green only on hover. The header Donate button and the gift picker's Give button stay solid green, so a solid donate button is always on screen.
   - PHP Green `#49A25B`: the logo, icons, thin accent lines and fills only. Never use it for text or behind white text; it is too light to read.
 - Secondary buttons are outlined navy and turn solid navy on hover, with no underline.
 - Official name: The People Helping People Network, Inc. (EIN 16-1687844).
