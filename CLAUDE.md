@@ -55,6 +55,7 @@ Every time:
 1. Headline in sentence case, under about 70 characters. Keep his headline if it already works.
 2. Write a one- or two-sentence share description for the link preview.
 3. Size the main photo for the web (at most 1600 pixels, under 300 KB), crop a 1200x630 share image, and write alt text.
+3a. Never repeat the main photo inside the article. If the article includes it with a caption, show that caption under the top photo instead.
 4. Use the article text exactly as given. Do not copyedit unless Jeff C. asks. Flag anything that looks wrong instead of changing it.
 5. Build the page in its own folder with a short web address, for example `maria-new-home/`.
 6. Add it to `ALL_STORIES` in `index.html` as the newest entry, so it leads "Gifts in Action" on the homepage and the Stories page.

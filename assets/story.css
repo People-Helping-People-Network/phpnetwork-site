@@ -78,3 +78,5 @@ h1,h2{font-family:var(--serif);font-weight:400;color:var(--title);line-height:1.
 .nav a.navgala{display:inline-flex;align-items:center;gap:8px}.nav a.navgala::before{content:"";width:8px;height:8px;border-radius:50%;background:#D4A84B;box-shadow:0 0 0 3px rgba(212,168,75,.22)}
 .gala-over [data-gala]{display:none!important}
 .fbar .fb-consent{grid-column:1/-1;margin:0;font-size:13px;line-height:1.5;color:rgba(255,255,255,.75)}
+.feat-fig{margin:0}
+.feat-fig figcaption{font-size:15px;line-height:1.55;color:var(--soft);margin:10px auto 0;max-width:calc(760px - 2*max(5vw,16px))}
