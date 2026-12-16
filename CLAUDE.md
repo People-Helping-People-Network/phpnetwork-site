@@ -92,9 +92,13 @@ and suggest where it should live instead.
 
 ## Brand
 
-- Navy `#17324D` for headings and buttons, PHP green `#49A25B` for accents, gold `#D4A84B` sparingly, light gray `#F6F7F9` for section bands.
+- Gold `#D4A84B` sparingly (stars, the gala dot). Light gray `#F6F7F9` for section bands.
 - Headlines: Instrument Serif. Body text: Source Sans 3.
-- Buttons: only give and donate buttons turn green on hover. All other buttons turn solid navy on hover, with no underline.
+- Colors have fixed jobs:
+  - Navy `#17324D`: headlines, body text, navigation, secondary (outlined) buttons and the big bands.
+  - Action Green `#368046`: every primary action button (Donate, Give, Get Tickets, Sign Up, Email Us, Tell Us About You) and selected states (chosen gift amount, active story filter). Hover goes to dark green `#2B6B3B`.
+  - PHP Green `#49A25B`: the logo, icons, thin accent lines and fills only. Never use it for text or behind white text; it is too light to read.
+- Secondary buttons are outlined navy and turn solid navy on hover, with no underline.
 - Official name: The People Helping People Network, Inc. (EIN 16-1687844).
 - Tagline: "Ordinary Gifts. Extraordinary Impact."
 - Spell Heydi with a y, never Heidi. Avoid the word "shack" for her story.
