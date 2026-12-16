@@ -26,6 +26,7 @@ keep everything else exactly as it is, and never leave the site broken.
 
 - The main site is one file, `index.html`. It is a single page whose sections are chosen by the part of the address after `#`: home, about, leadership, financials, impact, stories, involved (with jump spots give, volunteer, partner, follow), connect and contact.
 - Site photos sit at the top level of the repo, next to `index.html`.
+- The Stories page has one Featured Story chosen by Jeff C. (currently Heydi). It is a top story, not the newest one: new stories never replace it unless he asks. To change it, update the featured card and `FEAT` in `index.html`.
 - Story pages are separate folders, one per story (for example `heydi/`). They share `assets/story.css`.
 - WordPress photos and the 990 tax PDFs are in `media/YEAR/MONTH/`.
 - Redirect folders keep old WordPress links working: stories, news, founder, ourstory, leadership, financials, contact, volunteer, join, joinus, homepage, gala, gala-2027. Do not delete or rename them.
@@ -52,9 +53,10 @@ Use `assets/story-template.html` for every new story unless Jeff C. asks for som
 Jeff C. provides the article, the main photo, and optionally extra photos with their placement, the date (default: today) and the impact area (default: pick one of Housing, Hunger Relief, Healthcare, Education, Disaster Relief, Faith; donor and partner stories are "Why They Give").
 
 Every time:
-1. Headline in sentence case, under about 70 characters. Keep his headline if it already works.
+1. Story headlines use traditional news title case (capitalize major words; lowercase a, an, the, and, but, or, nor, for, as, and prepositions of three letters or fewer unless first or last). Keep his wording. This applies to story titles everywhere they appear: the story page, the share preview and the story cards. All other site headings stay in sentence case.
 2. Write a one- or two-sentence share description for the link preview.
 3. Size the main photo for the web (at most 1600 pixels, under 300 KB), crop a 1200x630 share image, and write alt text.
+3b. Save a 1200x630 crop of the main photo as `share.jpg` in the story folder. The story template points the share preview (og:image, twitter:image) at it, so a shared story shows its own photo, headline and description like a news article.
 3a. Never repeat the main photo inside the article. If the article includes it with a caption, show that caption under the top photo instead.
 4. Use the article text exactly as given. Do not copyedit unless Jeff C. asks. Flag anything that looks wrong instead of changing it.
 5. Build the page in its own folder with a short web address, for example `maria-new-home/`.
@@ -111,12 +113,11 @@ These stories are hidden from the site. Do not bring them back without asking: t
 
 ## Domain switch (phpnetwork.org)
 
-Moving phpnetwork.org to this site is a separate, planned project. Do not do any part of it on your own:
+Moving phpnetwork.org to this site is a separate, planned project. Do not do any part of it on your own. When Jeff C. says to, do it as one tested batch:
 
-- the `<meta name="robots" content="noindex">` line in `index.html`
-- the `CNAME` file and the DNS change
-- the link-preview (og) web addresses in `index.html`
-
-When the time comes, do it as one tested batch, keep the email (MX) records untouched, and confirm that `phpnetwork.org/gala` still works before calling it done.
+1. Replace every `https://people-helping-people-network.github.io/phpnetwork-site/` with `https://phpnetwork.org/` in every file. This updates the share previews, canonical links and share images on the homepage and every story page at once. Share and copy-link buttons need no change: they use whatever address the page is on.
+2. Remove the `<meta name="robots" content="noindex">` line from `index.html`, every story page and `assets/story-template.html`.
+3. Add the `CNAME` file containing `phpnetwork.org`, then make the DNS change. Keep the email (MX) records untouched.
+4. Confirm that `phpnetwork.org/gala` still works and that a story link shared in a text shows its own photo and headline.
 
 Still open before launch: privacy policy page, 404 page, final fact check, confirm the $25 dental figure, decide on the volunteer form, Search Console and analytics.
