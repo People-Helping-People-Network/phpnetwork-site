@@ -110,7 +110,7 @@ Do not change these unless Jeff L. Cardwell or Sara Marshall confirms the new va
 impact numbers, gift amounts and what they fund, the "100% of your gift" claim,
 gala date, venue and ticket prices, and leadership names and titles.
 
-The $25 dental exam figure in the gift picker is not confirmed yet. Do not repeat it elsewhere until it is.
+The impact numbers, gift amounts (including the $25 dental exam), leadership credentials and the Our Method partner claims were confirmed on December 16, 2026.
 
 ## The 2027 gala
 
@@ -132,7 +132,7 @@ Moving phpnetwork.org to this site is a separate, planned project. Do not do any
 3. Add the `CNAME` file containing `phpnetwork.org`, then make the DNS change. Keep the email (MX) records untouched.
 4. Confirm that `phpnetwork.org/gala` still works and that a story link shared in a text shows its own photo and headline.
 
-Still open before launch: privacy policy page, 404 page, final fact check, confirm the $25 dental figure, decide on the volunteer form, Search Console and analytics.
+Still open: privacy policy page, 404 page, decide on the volunteer form, Search Console and analytics, and moving the main page sections (Leadership, Financials and the rest) to their own pages so each gets its own link preview.
 
 ## Our Method page
 

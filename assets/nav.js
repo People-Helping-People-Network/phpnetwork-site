@@ -10,3 +10,5 @@
   if(mb) mb.addEventListener('click',function(){var o=hdr.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu')});
   [].forEach.call(hdr.querySelectorAll('.nav a'),function(a){a.addEventListener('click',function(){hdr.classList.remove('open');closeAll()})});
 })();
+
+document.querySelectorAll('.yr').forEach(function(e){e.textContent=new Date().getFullYear()});
