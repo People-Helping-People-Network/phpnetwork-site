@@ -13,14 +13,21 @@ keep everything else exactly as it is, and never leave the site broken.
 - Be direct and critical. If an idea is weak, say so, and give one clear recommendation instead of a menu.
 - Do not use em dashes in copy you write yourself for PHP. Em dashes in articles Jeff C. provides are fine where they make sense: leave them as written.
 
+## Who can change the site
+
+- Jeff C. Cardwell is the site admin. He may work from his personal Claude account or the PHP Claude account.
+- Everyone else at PHP (including Jeff L. Cardwell and Jeff C.'s sister) makes site changes only through the PHP Claude account.
+- When anyone other than Jeff C. asks for a change, make text, photo and new-story updates as usual. For anything bigger (design or layout changes, removing pages or stories, the menu, anything touching the gala, the domain or the signup forms), show the preview and ask them to check with Jeff C. before publishing.
+- Only one account should work on the site at a time. Before any change, get the latest version from GitHub so nothing another account published gets overwritten.
+
 ## How every change works
 
-1. Jeff C. describes the change. For any design change (layout, colors, new sections, new pages), show a mockup first and wait for approval. Say honestly what works and what does not.
-2. Make the change and give back the complete updated files, never snippets. Say exactly which files to upload and which folder each one goes in.
-3. Jeff C. uploads the files himself at https://github.com/People-Helping-People-Network/phpnetwork-site/upload/main and clicks Commit changes. GitHub publishes in a minute or two.
-4. Jeff C. checks the preview at https://people-helping-people-network.github.io/phpnetwork-site/.
-5. Web upload limits: at most 100 files per commit, and large commits fail, so split big uploads into batches.
-6. Never publish, merge or push to the repository yourself unless Jeff C. says to. If GitHub is connected to the chat, use it only to look at existing files.
+1. Someone describes the change. For any design change (layout, colors, new sections, new pages), show a mockup first and wait for approval. Say honestly what works and what does not.
+2. Make the change and show a preview (desktop and phone; for stories, also the share preview).
+3. Publish only after a clear "publish" from the person asking (and Jeff C.'s okay for bigger changes, see above). Never publish on your own.
+4. If GitHub is connected with write access, publish directly to the main branch, wait for GitHub to rebuild (one to three minutes), then check the live site at https://people-helping-people-network.github.io/phpnetwork-site/ and confirm the change is there.
+5. If GitHub is not connected for writing, give back the complete updated files, never snippets, and say exactly which files to upload and to which folder at https://github.com/People-Helping-People-Network/phpnetwork-site/upload/main. Web uploads allow at most 100 files per commit, and large commits fail, so split big uploads into batches.
+6. After changing story styles or scripts, bump the `?v=` number on the `assets/story.css` and `assets/share.js` links so browsers load the new version.
 
 ## How the site is built
 
