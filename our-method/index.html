@@ -24,7 +24,7 @@
 <meta name="twitter:image" content="https://people-helping-people-network.github.io/phpnetwork-site/media/2025/04/featured-san-vicente.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/story.css?v=20261215g">
+<link rel="stylesheet" href="../assets/story.css?v=20261215h">
 <script>if(new Date()>=new Date("2027-02-14T00:00:00"))document.documentElement.classList.add("gala-over")</script>
 <style>
 .method{--hdr:65px;--navy:#17324D;--green:#49A25B;--act:#368046;--gray:#F6F7F9;--line:#DFE4EA;--ink:#2B3A4A;--soft:#5B6B7C;--serif:'Instrument Serif',Georgia,serif;--sans:'Source Sans 3',Arial,sans-serif;font-family:var(--sans);color:var(--ink);font-size:18px;line-height:1.6}
@@ -69,13 +69,20 @@
 .method .edu{grid-column:1/-1;margin-top:0;border:1px solid var(--line);border-left:5px solid var(--act);border-radius:16px;padding:20px 24px;display:flex;gap:18px;align-items:center;font-size:17px}
 .method .edu b{color:var(--navy)}
 .method .ek{flex:none;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--act)}
-.method .fits{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 40px;margin:44px 0 64px}
-.method .fit{border-top:2px solid var(--line);padding:18px 0 0;display:flex;flex-direction:column}
+.method .fits{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 40px;margin:40px 0 60px}
+.method .fit{position:relative;display:flex;flex-direction:column;padding:20px 18px 20px;margin:0 -18px;border-radius:0 0 14px 14px;text-decoration:none;color:inherit;transition:transform .35s cubic-bezier(.2,.7,.2,1),background .3s,box-shadow .35s}
+.method .fit::after{content:"";position:absolute;left:18px;right:18px;top:0;height:2px;background:var(--line)}
+.method .fit::before{content:"";position:absolute;left:18px;top:0;height:2px;width:0;background:var(--green);z-index:1;transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.method .fit:hover,.method .fit:focus-visible{transform:translateY(-4px);background:#fff;box-shadow:0 18px 36px -22px rgba(23,50,77,.35)}
+.method .fit:hover::before,.method .fit:focus-visible::before{width:calc(100% - 36px)}
+.method .fit:hover h4{color:var(--act)}
+.method .fit h4{transition:color .2s}
 .method .fit h4{margin:0 0 6px;font-size:19px;color:var(--navy);line-height:1.25}
 .method .fit p{margin:0;font-size:16px;color:var(--soft);line-height:1.5;flex:1}
 .method .fit span{align-self:flex-start;margin-bottom:2px;font-size:13px;font-weight:700;color:var(--act);background:#EEF4F0;border-radius:999px;padding:4px 10px}
-.method .fit.dash{border-top-color:var(--green)}
+.method .fit.dash::before{width:calc(100% - 36px)}
 @media(max-width:900px){.method .fits{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.method .fit,.method .fit::before{transition:none}}
 .method .heq{margin:18px 0 0;font-size:clamp(22px,2.4vw,30px)}
 .method .proof{padding:96px 0}
 .method .pgrid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:56px;align-items:center}
@@ -196,9 +203,9 @@
 .method .faithband{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;display:flex;gap:14px;align-items:center;font-size:17px}
 .method .faithband b{color:var(--navy)}
 .method .faithband i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(73,162,91,.2)}
-.method .mcta{background:var(--navy);color:#fff;border-radius:24px;padding:56px;display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
-.method .mcta h2{color:#fff}
-.method .mcta p{color:#C9D4E3;margin:14px 0 0}
+.method .mcta{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 24px 50px -34px rgba(23,50,77,.35);border-radius:24px;padding:56px;display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.method .mcta h2{color:var(--navy)}
+.method .mcta p{color:var(--soft);margin:14px 0 0}
 @media(max-width:900px){.method .caps{height:190px;padding:0 14px}
 .method .step p{font-size:16px}
 .method .pill{padding:8px 11px;font-size:13px}
@@ -212,8 +219,8 @@
 <body>
 <header class="hdr"><div class="wrap bar">
   <a class="logo" href="../"><img src="../php-logo.png" width="774" height="226" alt="The People Helping People Network"></a>
-  <nav class="nav" aria-label="Main"><a class="navgala" data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">2027 Gala</a><a href="../#about" aria-current="page">About</a><a href="../#impact">Impact</a><a href="../#stories">Stories</a><a href="../#involved">Get Involved</a><a href="../#contact">Contact</a></nav>
-  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a>
+  <nav class="nav" id="mainnav" aria-label="Main"><a class="navgala" data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">2027 Gala</a><div class="dd cur" data-group="about"><button class="ddb" type="button" aria-expanded="false">About</button><div class="ddm"><a href="../#about">Our Story</a><a href="../our-method/" aria-current="page">Our Method</a><a href="../#leadership">Leadership</a><a href="../#financials">Financials</a></div></div><a href="../#impact">Impact</a><a href="../#stories">Stories</a><div class="dd" data-group="involved"><button class="ddb" type="button" aria-expanded="false">Get Involved</button><div class="ddm"><a href="../#involved">Ways to Help</a><a href="../#give">Give</a><a href="../#volunteer">Volunteer</a><a href="../#partner">Partner With Us</a><a href="../#follow">Stay Connected</a></div></div><a href="../#contact">Contact</a></nav>
+  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span></span><span></span><span></span></button>
 </div></header>
 
 <main class="method" id="main">
@@ -270,7 +277,7 @@
   <p class="eyebrow">Our partners</p>
   <h2>Partners we serve alongside, year after year.</h2><p class="sub">We work with dozens of organizations. These three have stood with us the longest.</p>
   <div class="cards">
-    <div class="card"><div class="ph"><img src="../partner-fuller.png" alt="The Fuller Center for Housing logo"></div><div class="bd"><h3>The Fuller Center for Housing</h3><p>Building and repairing homes alongside families. Founded by Millard Fuller.</p></div></div>
+    <div class="card"><div class="ph"><img src="../partner-fuller.png" alt="The Fuller Center for Housing logo"></div><div class="bd"><h3>The Fuller Center for Housing</h3><p>Building and repairing homes alongside families.</p></div></div>
     <div class="card"><div class="ph"><img src="../partner-convoy.png" alt="Convoy of Hope logo"></div><div class="bd"><h3>Convoy of Hope</h3><p>Feeding families, and showing up fast when disaster strikes.</p></div></div>
     <div class="card"><div class="ph"><img src="../partner-timmy.png" alt="Timmy Global Health logo"></div><div class="bd"><h3>Timmy Global Health</h3><p>Bringing medical care to communities that go without it.</p></div></div>
   </div>
@@ -280,15 +287,15 @@
   <p class="eyebrow">Partner with us</p>
   <h2>It starts with one person.</h2>
   <p class="sub">Beyond these three, PHP has worked with dozens of churches, businesses, clinics, schools and local governments. Almost every one of those partnerships began with one person who had a gift and asked where it could help. Bring your organization, or just bring yourself.</p>
-  <div class="fits"><div class="fit dash"><h4>You have a gift to share</h4><p>A trade, a profession, resources or connections. One person is often how a whole partnership begins.</p></div>
-    <div class="fit"><h4>Your church serves</h4><p>Send a team, adopt a community or support a family. Churches serve with us in all four areas.</p></div>
-    <div class="fit"><h4>Your business builds, makes or sells</h4><p>Materials, funding, logistics or skilled volunteers. Your strengths fill real gaps.</p></div>
-    <div class="fit"><h4>Your clinic or practice cares for people</h4><p>Doctors, dentists, nurses and supplies help us bring care where there is none.</p></div>
-    <div class="fit"><h4>Your school or program teaches</h4><p>Help us open more doors for the students we sponsor and the cooks we train, with classes, mentors or job placements.</p></div>
-    <div class="fit"><h4>Your government serves a community</h4><p>We work with local governments to find the greatest needs, cut red tape and bridge the gap between public and private help.</p></div>
+  <div class="fits"><a class="fit dash" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Myself"><h4>You have a gift to share</h4><p>A trade, a profession, resources or connections. One person is often how a whole partnership begins.</p></a>
+    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Church"><h4>Your church serves</h4><p>Send a team, adopt a community or support a family. Churches serve with us in all four areas.</p></a>
+    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Business"><h4>Your business builds, makes or sells</h4><p>Materials, funding, logistics or skilled volunteers. Your strengths fill real gaps.</p></a>
+    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Clinic%20or%20practice"><h4>Your clinic or practice cares for people</h4><p>Doctors, dentists, nurses and supplies help us bring care where there is none.</p></a>
+    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20School%20or%20program"><h4>Your school or program teaches</h4><p>Help us open more doors for the students we sponsor and the cooks we train, with classes, mentors or job placements.</p></a>
+    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Local%20government"><h4>Your government serves a community</h4><p>We work with local governments to find the greatest needs, cut red tape and bridge the gap between public and private help.</p></a>
     
   </div>
-  <div class="mcta"><figure class="ctaimg"><img src="../method-volunteer.jpg" alt="A volunteer laughs with a young boy outside a row of new homes." loading="lazy"></figure><div class="ctat"><h2>Whatever you bring, we'll put it to work.</h2><p>Tell us what you have to offer, for yourself or your organization, and we'll show you where it fits in the Hope Equation.</p><div class="ctab"><a class="btn give" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP">Partner With Us →</a><a class="ctal" href="../#involved">Or give and volunteer →</a></div></div></div>
+  <div class="mcta"><figure class="ctaimg"><img src="../method-volunteer.jpg" alt="A volunteer laughs with a young boy outside a row of new homes." loading="lazy"></figure><div class="ctat"><h2>Whatever you bring, we'll put it to work.</h2><p>Tell us what you have to offer, for yourself or your organization, and we'll show you where it fits in the Hope Equation.</p><div class="ctab"><a class="btn give" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP">Partner With Us →</a></div></div></div>
 </div></section>
 </main>
 <section class="fbar-w" id="sec-follow" aria-label="Newsletter signup"><div class="wrap">
@@ -335,6 +342,7 @@ f.addEventListener('submit',e=>{const bad=(el,t)=>{e.preventDefault();m.textCont
  if(g('fb-mo').value.replace(/\D/g,'').length<10)return bad(g('fb-mo'),'Please enter a mobile number, including area code.');
  m.textContent='Thank you. Mailchimp opened a new tab to confirm your signup.';m.className='fb-msg';m.hidden=false;});}
 </script>
+<script src="../assets/nav.js?v=20261215a"></script>
 <script>{const h=document.querySelector(".hdr"),m=document.querySelector(".method");const f=()=>m.style.setProperty("--hdr",h.offsetHeight+"px");f();addEventListener("resize",f)}</script>
 <script>
 (function(){

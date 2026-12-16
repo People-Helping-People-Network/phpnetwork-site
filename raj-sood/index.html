@@ -25,14 +25,14 @@
 <meta name="twitter:image" content="https://people-helping-people-network.github.io/phpnetwork-site/raj-sood/share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/story.css?v=20261215g">
+<link rel="stylesheet" href="../assets/story.css?v=20261215h">
 <script>if(new Date()>=new Date("2027-02-14T00:00:00"))document.documentElement.classList.add("gala-over")</script>
 </head>
 <body>
 <header class="hdr"><div class="wrap bar">
   <a class="logo" href="../"><img src="../php-logo.png" width="774" height="226" alt="The People Helping People Network"></a>
-  <nav class="nav" aria-label="Main"><a class="navgala" data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">2027 Gala</a><a href="../#about">About</a><a href="../#impact">Impact</a><a href="../#stories" aria-current="page">Stories</a><a href="../#involved">Get Involved</a><a href="../#contact">Contact</a></nav>
-  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a>
+  <nav class="nav" id="mainnav" aria-label="Main"><a class="navgala" data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">2027 Gala</a><div class="dd" data-group="about"><button class="ddb" type="button" aria-expanded="false">About</button><div class="ddm"><a href="../#about">Our Story</a><a href="../our-method/">Our Method</a><a href="../#leadership">Leadership</a><a href="../#financials">Financials</a></div></div><a href="../#impact">Impact</a><a href="../#stories" aria-current="page">Stories</a><div class="dd" data-group="involved"><button class="ddb" type="button" aria-expanded="false">Get Involved</button><div class="ddm"><a href="../#involved">Ways to Help</a><a href="../#give">Give</a><a href="../#volunteer">Volunteer</a><a href="../#partner">Partner With Us</a><a href="../#follow">Stay Connected</a></div></div><a href="../#contact">Contact</a></nav>
+  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span></span><span></span><span></span></button>
 </div></header>
 
 <main>
@@ -135,5 +135,6 @@ f.addEventListener('submit',e=>{const bad=(el,t)=>{e.preventDefault();m.textCont
  m.textContent='Thank you. Mailchimp opened a new tab to confirm your signup.';m.className='fb-msg';m.hidden=false;});}
 </script>
 <script src="../assets/share.js?v=20261215b"></script>
+<script src="../assets/nav.js?v=20261215a"></script>
 </body>
 </html>
