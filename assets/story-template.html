@@ -1,0 +1,88 @@
+<!-- PHP story page template. Placeholders in double braces are filled for each new story. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- PREVIEW: remove the robots line below on launch day -->
+<meta name="robots" content="noindex">
+<title>{{TITLE}} | The People Helping People Network</title>
+<meta name="description" content="{{DESC}}">
+<link rel="icon" href="../php-mark.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The People Helping People Network">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:image" content="{{OGIMG}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/story.css">
+<script>if(new Date()>=new Date("2027-02-14T00:00:00"))document.documentElement.classList.add("gala-over")</script>
+</head>
+<body>
+<header class="hdr"><div class="wrap bar">
+  <a class="logo" href="../"><img src="../php-logo.png" width="774" height="226" alt="The People Helping People Network"></a>
+  <nav class="nav" aria-label="Main"><a class="navgala" data-gala href="https://secure.anedot.com/phpnetwork/events/2027shag" target="_blank" rel="noopener">2027 Gala</a><a href="../#about">About</a><a href="../#impact">Impact</a><a href="../#stories" aria-current="page">Stories</a><a href="../#involved">Get Involved</a><a href="../#contact">Contact</a></nav>
+  <a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Donate</a>
+</div></header>
+
+<main>
+<article class="story">
+  <div class="wrap narrow">
+    <a class="back" href="../#stories">← All Stories</a>
+    <p class="kicker"><span class="label">{{LABEL}}</span><span class="date">{{DATE}}</span></p>
+    <h1>{{TITLE}}</h1>
+  </div>
+  <div class="wrap feat-wrap">{{FEATURED}}</div>
+  <div class="wrap narrow body">
+{{BODY}}
+  </div>
+</article>
+
+<section class="close"><div class="wrap">
+  <h2>Every story here started with a gift.</h2>
+  <div class="acts"><a class="btn give" href="https://secure.anedot.com/phpnetwork/givehope" target="_blank" rel="noopener">Give Today</a><a class="btn line" href="../#volunteer">Volunteer →</a></div>
+</div></section>
+
+<section class="more"><div class="wrap">
+  <h2>More Stories</h2>
+  <div class="more-grid">
+{{MORE}}
+  </div>
+  <a class="btn line" href="../#stories">All Stories</a>
+</div></section>
+
+<section class="fbar-w" id="sec-follow" aria-label="Newsletter signup"><div class="wrap">
+  <div class="fbar">
+    <div><h2>Follow the impact</h2><p class="fb-sub">Stories and updates from the field, a few times a month.</p></div>
+    <form id="fbform" action="https://phpnetwork.us7.list-manage.com/subscribe/post?u=50758c41d2f925db5d8de66f3&amp;id=9e56a2808d" method="post" target="_blank" novalidate>
+      <input id="fb-fn" name="MERGE1" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
+      <input id="fb-ln" name="MERGE2" placeholder="Last name" aria-label="Last name" autocomplete="family-name" required>
+      <input id="fb-em" name="MERGE0" type="email" placeholder="Email" aria-label="Email address" autocomplete="email" required>
+      <input id="fb-mo" name="MERGE5" type="tel" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel" inputmode="tel" required>
+      <button type="submit">Sign Up</button>
+      <p class="fb-consent">By signing up, you agree to receive emails and occasional text messages from PHP. Message and data rates may apply. Unsubscribe anytime.</p>
+      <div class="fb-hp" aria-hidden="true"><input type="text" name="b_50758c41d2f925db5d8de66f3_9e56a2808d" tabindex="-1" value=""></div>
+      <p class="fb-msg" id="fb-msg" role="status" hidden></p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="wrap">
+  <a class="logo" href="../"><img src="../php-logo.png" width="774" height="226" alt="The People Helping People Network"></a>
+  <p>© 2026 The People Helping People Network, Inc. · EIN 16-1687844<br>3205 Madison Avenue, Indianapolis, IN 46227 · <a href="mailto:info@phpnetwork.org">info@phpnetwork.org</a></p>
+</div></footer>
+<script>
+{const f=document.getElementById('fbform'),m=document.getElementById('fb-msg'),g=id=>document.getElementById(id);
+f.addEventListener('submit',e=>{const bad=(el,t)=>{e.preventDefault();m.textContent=t;m.className='fb-msg err';m.hidden=false;el.focus()};
+ if(!g('fb-fn').value.trim())return bad(g('fb-fn'),'Please enter your first name.');
+ if(!g('fb-ln').value.trim())return bad(g('fb-ln'),'Please enter your last name.');
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(g('fb-em').value.trim()))return bad(g('fb-em'),'Please enter a valid email address.');
+ if(g('fb-mo').value.replace(/\D/g,'').length<10)return bad(g('fb-mo'),'Please enter a mobile number, including area code.');
+ m.textContent='Thank you. Mailchimp opened a new tab to confirm your signup.';m.className='fb-msg';m.hidden=false;});}
+</script>
+</body>
+</html>

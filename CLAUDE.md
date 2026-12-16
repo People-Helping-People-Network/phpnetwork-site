@@ -11,7 +11,7 @@ keep everything else exactly as it is, and never leave the site broken.
 - Use plain words. Never ask about code, branches or commits.
 - If a request is unclear, ask one short question in plain language before changing anything.
 - Be direct and critical. If an idea is weak, say so, and give one clear recommendation instead of a menu.
-- Do not use em dashes in anything you write for PHP, including chat replies, emails and site copy.
+- Do not use em dashes in copy you write yourself for PHP. Em dashes in articles Jeff C. provides are fine where they make sense: leave them as written.
 
 ## How every change works
 
@@ -44,6 +44,22 @@ keep everything else exactly as it is, and never leave the site broken.
 - Any JavaScript other than the story, gift, slideshow and bio data described above.
 - The `CNAME` file once it exists. It connects the site to phpnetwork.org. Deleting it takes the site offline.
 - The Mailchimp signup form address and field names.
+
+## Adding a new story
+
+Use `assets/story-template.html` for every new story unless Jeff C. asks for something custom.
+
+Jeff C. provides the article, the main photo, and optionally extra photos with their placement, the date (default: today) and the impact area (default: pick one of Housing, Hunger Relief, Healthcare, Education, Disaster Relief, Faith; donor and partner stories are "Why They Give").
+
+Every time:
+1. Headline in sentence case, under about 70 characters. Keep his headline if it already works.
+2. Write a one- or two-sentence share description for the link preview.
+3. Size the main photo for the web (at most 1600 pixels, under 300 KB), crop a 1200x630 share image, and write alt text.
+4. Use the article text exactly as given. Do not copyedit unless Jeff C. asks. Flag anything that looks wrong instead of changing it.
+5. Build the page in its own folder with a short web address, for example `maria-new-home/`.
+6. Add it to `ALL_STORIES` in `index.html` as the newest entry, so it leads "Gifts in Action" on the homepage and the Stories page.
+7. Donor and partner stories ("Why They Give") also go first in the `WHY` list on Get Involved with a short quote from the article, and the oldest card there rotates out.
+8. Show a preview on desktop and phone, plus the share preview, and publish only when Jeff C. says "publish".
 
 ## Never put these in this repository
 

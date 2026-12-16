@@ -73,3 +73,8 @@ h1,h2{font-family:var(--serif);font-weight:400;color:var(--title);line-height:1.
 .ft .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
 .ft .logo img{height:52px}
 .ft p{margin:0;line-height:1.6}
+
+/* menu gala link, gala expiry, signup consent */
+.nav a.navgala{display:inline-flex;align-items:center;gap:8px}.nav a.navgala::before{content:"";width:8px;height:8px;border-radius:50%;background:#D4A84B;box-shadow:0 0 0 3px rgba(212,168,75,.22)}
+.gala-over [data-gala]{display:none!important}
+.fbar .fb-consent{grid-column:1/-1;margin:0;font-size:13px;line-height:1.5;color:rgba(255,255,255,.75)}
