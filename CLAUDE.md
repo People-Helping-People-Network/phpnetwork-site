@@ -63,7 +63,7 @@ Every time:
 1. Story headlines use traditional news title case (capitalize major words; lowercase a, an, the, and, but, or, nor, for, as, and prepositions of three letters or fewer unless first or last). Keep his wording. This applies to story titles everywhere they appear: the story page, the share preview and the story cards. All other site headings stay in sentence case.
 2. Write a one- or two-sentence share description for the link preview.
 3. Size the main photo for the web (at most 1600 pixels, under 300 KB), crop a 1200x630 share image, and write alt text.
-3b. Save a 1200x630 crop of the main photo as `share.jpg` in the story folder. The story template points the share preview (og:image, twitter:image) at it, so a shared story shows its own photo, headline and description like a news article.
+3b. Save a 1200x630 crop of the main photo as `share.jpg` in the story folder. The share image must always come from the story's current top photo: whenever the top photo changes, remake `share.jpg` from it. If the top photo is smaller than 1200x630 or not a wide shot, fit the whole photo at full height over a blurred, slightly navy-tinted copy of itself instead of stretching it. The story template points the share preview (og:image, twitter:image) at it, so a shared story shows its own photo, headline and description like a news article.
 3a. Never repeat the main photo inside the article. If the article includes it with a caption, show that caption under the top photo instead.
 4. Use the article text exactly as given. Do not copyedit unless Jeff C. asks. Flag anything that looks wrong instead of changing it.
 5. Build the page in its own folder with a short web address, for example `maria-new-home/`.
