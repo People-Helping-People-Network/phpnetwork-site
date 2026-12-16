@@ -73,10 +73,9 @@
 .method .fit{position:relative;display:flex;flex-direction:column;padding:20px 0 4px;text-decoration:none;color:inherit}
 .method .fit::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--line)}
 .method .fit::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--green);z-index:1;transition:width .5s cubic-bezier(.2,.7,.2,1)}
-.method .fit:hover::before,.method .fit:focus-visible::before{width:100%}
+.method .fit:hover::before{width:100%}
 .method .fit h4{transition:transform .4s cubic-bezier(.2,.7,.2,1),color .2s}
-.method .fit:hover h4,.method .fit:focus-visible h4{transform:translateX(8px);color:var(--act)}
-.method .fit:focus-visible{outline:2px solid var(--green);outline-offset:6px;border-radius:4px}
+.method .fit:hover h4{transform:translateX(8px);color:var(--act)}
 .method .fit h4{margin:0 0 6px;font-size:19px;color:var(--navy);line-height:1.25}
 .method .fit p{margin:0;font-size:16px;color:var(--soft);line-height:1.5;flex:1}
 .method .fit span{align-self:flex-start;margin-bottom:2px;font-size:13px;font-weight:700;color:var(--act);background:#EEF4F0;border-radius:999px;padding:4px 10px}
@@ -287,12 +286,12 @@
   <p class="eyebrow">Partner with us</p>
   <h2>It starts with one person.</h2>
   <p class="sub">Beyond these three, PHP has worked with dozens of churches, businesses, clinics, schools and local governments. Almost every one of those partnerships began with one person who had a gift and asked where it could help. Bring your organization, or just bring yourself.</p>
-  <div class="fits"><a class="fit dash" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Myself"><h4>You have a gift to share</h4><p>A trade, a profession, resources or connections. One person is often how a whole partnership begins.</p></a>
-    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Church"><h4>Your church serves</h4><p>Send a team, adopt a community or support a family. Churches serve with us in all four areas.</p></a>
-    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Business"><h4>Your business builds, makes or sells</h4><p>Materials, funding, logistics or skilled volunteers. Your strengths fill real gaps.</p></a>
-    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Clinic%20or%20practice"><h4>Your clinic or practice cares for people</h4><p>Doctors, dentists, nurses and supplies help us bring care where there is none.</p></a>
-    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20School%20or%20program"><h4>Your school or program teaches</h4><p>Help us open more doors for the students we sponsor and the cooks we train, with classes, mentors or job placements.</p></a>
-    <a class="fit" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP%3A%20Local%20government"><h4>Your government serves a community</h4><p>We work with local governments to find the greatest needs, cut red tape and bridge the gap between public and private help.</p></a>
+  <div class="fits"><div class="fit dash"><h4>You have a gift to share</h4><p>A trade, a profession, resources or connections. One person is often how a whole partnership begins.</p></div>
+    <div class="fit"><h4>Your church serves</h4><p>Send a team, adopt a community or support a family. Churches serve with us in all four areas.</p></div>
+    <div class="fit"><h4>Your business builds, makes or sells</h4><p>Materials, funding, logistics or skilled volunteers. Your strengths fill real gaps.</p></div>
+    <div class="fit"><h4>Your clinic or practice cares for people</h4><p>Doctors, dentists, nurses and supplies help us bring care where there is none.</p></div>
+    <div class="fit"><h4>Your school or program teaches</h4><p>Help us open more doors for the students we sponsor and the cooks we train, with classes, mentors or job placements.</p></div>
+    <div class="fit"><h4>Your government serves a community</h4><p>We work with local governments to find the greatest needs, cut red tape and bridge the gap between public and private help.</p></div>
     
   </div>
   <div class="mcta"><figure class="ctaimg"><img src="../method-volunteer.jpg" alt="A volunteer laughs with a young boy outside a row of new homes." loading="lazy"></figure><div class="ctat"><h2>Whatever you bring, we'll put it to work.</h2><p>Tell us what you have to offer, for yourself or your organization, and we'll show you where it fits in the Hope Equation.</p><div class="ctab"><a class="btn give" href="mailto:info@phpnetwork.org?subject=Partnering%20with%20PHP">Partner With Us →</a></div></div></div>
