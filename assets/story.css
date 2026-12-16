@@ -120,5 +120,4 @@ footer.ft nav a:hover{background-size:100% 1px}
 .sh-bot h2{font-size:30px;margin:0}
 .sh-bot p{margin:8px 0 18px;color:var(--soft)}
 .sh-bot .sh-row{justify-content:center}
-.sh-lg .sh-b{height:44px;padding:0 16px}
-@media(max-width:560px){.sh-lg .sh-b span{display:none}.sh-lg .sh-b{width:44px;padding:0}.sh-lg .sh-native span{display:inline}.sh-lg .sh-native{width:auto;padding:0 16px}}
+.sh-lg{gap:12px}.sh-lg .sh-b{width:48px;height:48px;padding:0}.sh-lg .sh-b svg{width:20px;height:20px}

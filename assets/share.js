@@ -14,12 +14,12 @@
   var canNative = !!navigator.share;
   function btns(labels) {
     var h = '';
-    if (canNative) h += '<button type="button" class="sh-b sh-native" aria-label="Share">' + I.share + (labels ? '<span>Share</span>' : '') + '</button>';
-    h += '<a class="sh-b" href="https://www.facebook.com/sharer/sharer.php?u=' + u + '" target="_blank" rel="noopener" aria-label="Share on Facebook">' + I.fb + (labels ? '<span>Facebook</span>' : '') + '</a>';
-    h += '<a class="sh-b" href="https://www.linkedin.com/sharing/share-offsite/?url=' + u + '" target="_blank" rel="noopener" aria-label="Share on LinkedIn">' + I.li + (labels ? '<span>LinkedIn</span>' : '') + '</a>';
-    h += '<a class="sh-b" href="https://twitter.com/intent/tweet?url=' + u + '&text=' + t + '" target="_blank" rel="noopener" aria-label="Share on X">' + I.x + (labels ? '<span>X</span>' : '') + '</a>';
-    h += '<a class="sh-b" href="mailto:?subject=' + t + '&body=' + encodeURIComponent(title + '\n\n' + url) + '" aria-label="Forward by email">' + I.mail + (labels ? '<span>Email</span>' : '') + '</a>';
-    h += '<button type="button" class="sh-b sh-copy" aria-label="Copy link">' + I.link + (labels ? '<span>Copy link</span>' : '') + '</button>';
+    if (canNative) h += '<button type="button" class="sh-b sh-native" aria-label="Share" title="Share">' + I.share + (labels ? '<span>Share</span>' : '') + '</button>';
+    h += '<a class="sh-b" href="https://www.facebook.com/sharer/sharer.php?u=' + u + '" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Facebook">' + I.fb + (labels ? '<span>Facebook</span>' : '') + '</a>';
+    h += '<a class="sh-b" href="https://www.linkedin.com/sharing/share-offsite/?url=' + u + '" target="_blank" rel="noopener" aria-label="Share on LinkedIn" title="LinkedIn">' + I.li + (labels ? '<span>LinkedIn</span>' : '') + '</a>';
+    h += '<a class="sh-b" href="https://twitter.com/intent/tweet?url=' + u + '&text=' + t + '" target="_blank" rel="noopener" aria-label="Share on X" title="X">' + I.x + (labels ? '<span>X</span>' : '') + '</a>';
+    h += '<a class="sh-b" href="mailto:?subject=' + t + '&body=' + encodeURIComponent(title + '\n\n' + url) + '" aria-label="Forward by email" title="Email">' + I.mail + (labels ? '<span>Email</span>' : '') + '</a>';
+    h += '<button type="button" class="sh-b sh-copy" aria-label="Copy link" title="Copy link">' + I.link + (labels ? '<span>Copy link</span>' : '') + '</button>';
     return h;
   }
   function wire(root) {
@@ -49,5 +49,5 @@
   }
   // bottom: labeled buttons after the story
   var bot = document.querySelector('[data-share="bottom"]');
-  if (bot) { bot.innerHTML = '<h2>Share this story</h2><p>Every share helps another family get connected to hope.</p><div class="sh-row sh-lg">' + btns(true) + '</div>'; wire(bot); }
+  if (bot) { bot.innerHTML = '<h2>Share this story</h2><p>Every share helps another family get connected to hope.</p><div class="sh-row sh-lg">' + btns(false) + '</div>'; wire(bot); }
 })();
