@@ -48,7 +48,7 @@ and suggest where it should live instead.
   ideally under 300 KB. The site must stay well under GitHub Pages' 1 GB limit.
 - Use short lowercase file names with hyphens, like `maribel-new-home.jpg`.
 - Always write alt text that describes the photo for people who cannot see it.
-- Keep the photographer credit that is already on the image.
+- Photographer credits do not need to be kept. Todd Scoggins has given PHP full rights to his photos, so they can be cropped freely.
 
 ## Brand
 
