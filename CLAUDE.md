@@ -133,3 +133,11 @@ Moving phpnetwork.org to this site is a separate, planned project. Do not do any
 4. Confirm that `phpnetwork.org/gala` still works and that a story link shared in a text shows its own photo and headline.
 
 Still open before launch: privacy policy page, 404 page, final fact check, confirm the $25 dental figure, decide on the volunteer form, Search Console and analytics.
+
+## Our Method page
+
+- `our-method/index.html` is the Hope Equation page (About menu → Our Method). It uses the shared header and footer, plus its own styles scoped under `.method` and a small script for the scroll diagram.
+- The diagram's labels, steps and captions live in that file. Change the words freely; do not change the diagram's shape, circles or lines unless Jeff C. asks. The shape was redesigned on purpose so no lines cross (it must never look like a star).
+- The four foundations are always named Housing, Hunger Relief, Healthcare and Education (and Disaster Relief), matching the book and the About page.
+- Core partners shown by name: The Fuller Center for Housing, Convoy of Hope and Timmy Global Health. Do not name any other partner organization without Jeff C.'s okay. Logos are `partner-fuller.png`, `partner-convoy.png`, `partner-timmy.png`.
+- Partner descriptions, the Millard Fuller credit line and the San Vicente details count as facts to protect.
