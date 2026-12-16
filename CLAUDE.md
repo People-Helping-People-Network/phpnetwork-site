@@ -117,7 +117,8 @@ The impact numbers, gift amounts (including the $25 dental exam), leadership cre
 - Every gala button and link goes straight to Anedot: https://secure.anedot.com/phpnetwork/events/2027shag. There is no gala page on this site, on purpose.
 - `phpnetwork.org/gala` is on printed invites and must keep working. The `gala/` and `gala-2027/` redirect folders handle it.
 - Every gala-only item in `index.html` carries a `data-gala` marker, and a small script hides all of them on February 14, 2027. When you add any new gala item (a bar, card, button or link), add `data-gala` to it so it expires with the rest.
-- The gala slide-in, the nav link and everything marked `data-gala` stop showing after the gala.
+- The gala slide-in shows once per visit (it stays closed after someone sees it, until they come back another day). It, the nav link and everything marked `data-gala` stop showing after the gala.
+- Gift picker buttons open Anedot with the chosen amount already filled in (`givehope?amount=300`). Plain Donate and Give buttons use the bare givehope link.
 
 ## Hidden on purpose
 
