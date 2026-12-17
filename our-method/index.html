@@ -209,6 +209,11 @@
 @media(max-width:900px){.method .caps{padding:0 14px}
 .method .step p{font-size:16px}
 .method .pill{padding:8px 11px;font-size:13px}
+.method .pills{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:100%;max-width:420px;margin-left:auto;margin-right:auto;padding:0 16px;box-sizing:border-box}
+.method .pill{grid-column:span 2;text-align:center}
+.method .pill[data-go="4"],.method .pill[data-go="5"]{grid-column:span 3}
+.method .pill[data-go="6"]{grid-column:1/-1;justify-self:center;width:62%;margin-top:6px;padding:14px 20px;font-size:16px;letter-spacing:.18em;text-transform:uppercase;border-width:2px;border-color:var(--navy)}
+.method .pill[data-go="6"][aria-selected=true]{border-color:var(--act)}
 .method .cards,.method .pillars{grid-template-columns:1fr}
 .method .mcta{grid-template-columns:1fr;padding:36px}}
 @media(prefers-reduced-motion:reduce){.method .ln,.method .nd,.method .step,.method .faith,.method .ftxt{transition:none}
@@ -243,7 +248,7 @@
         <g class="nd hub" id="hub"><circle class="ring" cx="320" cy="320" r="82"/><circle class="b" cx="320" cy="320" r="82"/><image href="../php-mark.png" x="271" y="276" width="98" height="88"/></g>
       </svg></div>
     <div class="caps"><div class="step" data-s="1"><span class="n">Without a center</span><h3>Good work, in pieces.</h3><p>Build a house, and the family may still go hungry. Give food, and they may have nowhere to live. Meet one need alone, and the cycle of crisis keeps coming back.</p></div><div class="step" data-s="2"><span class="n">PHP at the center</span><h3>We connect the dots.</h3><p>Great organizations already do great work. PHP brings them together around four foundations in every community: one holistic approach, built for change that lasts.</p></div><div class="step" data-s="3"><span class="n">The multiplier</span><h3>Faith multiplies it.</h3><p>Faith isn't a fifth program. It's the reason we do all four, and it runs through every team.</p></div><div class="step" data-s="4"><span class="n">Ready when it counts</span><h3>When disaster hits, all four move.</h3><p>A disaster hits homes, food, health and jobs at once. With the network already in place, all four teams respond together.</p></div><div class="step" data-s="5"><span class="n">Always growing</span><h3>Any need. Any partner.</h3><p>If there's a need and someone who wants to meet it, we'll connect them. That's how the network keeps growing.</p></div><div class="step eqstep" data-s="6"><span class="n">The Hope Equation</span><div class="eq"><span class="par">(</span>Housing <i>+</i> Hunger Relief <i>+</i> Healthcare <i>+</i> Education<span class="par">)</span> <i>×</i> Faith <i>=</i> <b>Hope</b></div><p>That's how we break the cycle of crisis.</p></div></div>
-    <div class="pills" role="tablist" aria-label="Steps"><button type="button" class="pill" data-go="1">Scattered</button><button type="button" class="pill" data-go="2">Together</button><button type="button" class="pill" data-go="3">Faith</button><button type="button" class="pill" data-go="4">Disaster Relief</button><button type="button" class="pill" data-go="5">Growing</button><button type="button" class="pill" data-go="6">Hope</button></div>
+    <div class="pills" role="tablist" aria-label="Steps"><button type="button" class="pill" data-go="1">Scattered</button><button type="button" class="pill" data-go="2">Together</button><button type="button" class="pill" data-go="3">Faith</button><button type="button" class="pill" data-go="4">Disaster Relief</button><button type="button" class="pill" data-go="5">Growth</button><button type="button" class="pill" data-go="6">Hope</button></div>
   </div>
 </div></section>
 
