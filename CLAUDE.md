@@ -31,6 +31,8 @@ keep everything else exactly as it is, and never leave the site broken.
 
 ## How the site is built
 
+- Search engine files: `sitemap.xml` (every page Google should list), `robots.txt` (points Google to the sitemap) and `404.html` (the branded "page not found" page). The homepage carries a canonical link and a nonprofit description block (`application/ld+json`) with the official name, EIN, address, logo, socials and donate link; keep it in step if any of those change.
+
 - The main site is one file, `index.html`. It is a single page whose sections are chosen by the part of the address after `#`: home, about, leadership, financials, impact, stories, involved (with jump spots give, volunteer, partner, follow), connect and contact.
 - Site photos sit at the top level of the repo, next to `index.html`.
 - The Stories page has one Featured Story chosen by Jeff C. (currently Heydi). It is a top story, not the newest one: new stories never replace it unless he asks. To change it, update the featured card and `FEAT` in `index.html`.
@@ -69,7 +71,8 @@ Every time:
 5. Build the page in its own folder with a short web address, for example `maria-new-home/`.
 6. Add it to `ALL_STORIES` in `index.html` as the newest entry, so it leads "Gifts in Action" on the homepage and the Stories page.
 7. Donor and partner stories ("Why They Give") also go first in the `WHY` list on Get Involved with a short quote from the article, and the oldest card there rotates out.
-8. Show a preview on desktop and phone, plus the share preview, and publish only when Jeff C. says "publish".
+8. Add the story's address to `sitemap.xml` with its date as `lastmod`, and update the homepage's `lastmod` to the same date.
+9. Show a preview on desktop and phone, plus the share preview, and publish only when Jeff C. says "publish".
 
 ## Never put these in this repository
 
@@ -120,9 +123,9 @@ The impact numbers, gift amounts (including the $25 dental exam), leadership cre
 - The gala slide-in shows once per visit (it stays closed after someone sees it, until they come back another day). It, the nav link and everything marked `data-gala` stop showing after the gala.
 - Gift picker buttons open Anedot with the chosen amount already filled in (`givehope?amount=300`). Plain Donate and Give buttons use the bare givehope link.
 
-## Hidden on purpose
+## Removed stories
 
-These stories are hidden from the site. Do not bring them back without asking: the FOP honor, Elise Nieshalla, Mark Warner, "The new El Salvador" and the immigration piece.
+The FOP honor, Elise Nieshalla, Mark Warner, "The new El Salvador" and the immigration piece were deleted from the site on purpose (pages, photos and story-list entries). Do not bring them back without asking. To take a story down in the future, delete its folder, its photos that no other page uses, its `ALL_STORIES` entry and its `sitemap.xml` line. Hiding it from the lists is not enough: the page stays public.
 
 ## Domain switch (phpnetwork.org)
 
@@ -133,7 +136,7 @@ Moving phpnetwork.org to this site is a separate, planned project. Do not do any
 3. Add the `CNAME` file containing `phpnetwork.org`, then make the DNS change. Keep the email (MX) records untouched.
 4. Confirm that `phpnetwork.org/gala` still works and that a story link shared in a text shows its own photo and headline.
 
-Still open: privacy policy page, 404 page, decide on the volunteer form, Search Console and analytics, and moving the main page sections (Leadership, Financials and the rest) to their own pages so each gets its own link preview.
+Still open: privacy policy page, decide on the volunteer form, Search Console (submit `sitemap.xml`) and analytics, and moving the main page sections (Leadership, Financials and the rest) to their own pages so each gets its own link preview.
 
 ## Our Method page
 
