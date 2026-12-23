@@ -111,7 +111,7 @@ and suggest where it should live instead.
 - "Hope Changes Everything" is not a tagline. Use it only inside a specific campaign or story, never beside the logo or in a header.
 - What makes PHP different: "We start with a question: what do you have to give? It might be a skill, an hour, a meal or a dollar. We connect it to a real need, working alongside the local people who know that need best."
 - Say "100% of donations go directly to our programs" or "100% of your gift goes directly to our programs." Never say PHP is all-volunteer, volunteer-run or has no paid staff.
-- Logos: the main logo goes on white or light backgrounds. The all-white alternate goes on any dark background, or over a dark, calm part of a photo (never a face). The white-and-green version is for navy only.
+- Logos: the main logo and symbol go on white or light backgrounds. The all-white logo and all-white symbol go on any dark background, or over a dark, calm part of a photo (never a face). Do not use a white-and-green logo.
 - Spell Heydi with a y, never Heidi. Avoid the word "shack" for her story.
 
 ## Facts to protect
