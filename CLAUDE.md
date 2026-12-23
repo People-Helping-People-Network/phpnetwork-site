@@ -99,7 +99,7 @@ and suggest where it should live instead.
 - Emails use the same colors and logo. Email fonts: Instrument Serif falling back to Georgia for headlines, Source Sans 3 falling back to Arial for text.
 - Gold (`#D4A84B` and its darker text shade `#8A6A22`) is reserved for the gala only: the gala menu dot, the gala date lines and the gala card. Never use gold for anything else. Rating stars are PHP Green.
 - Light gray `#F6F7F9` for section bands.
-- Headlines: Instrument Serif. Body text: Source Sans 3.
+- Headlines and big numbers: Newsreader, Medium weight (500), falling back to Georgia. Body text: Source Sans 3. Do not use Instrument Serif on the website.
 - Colors have fixed jobs:
   - Navy `#17324D`: headlines, body text, navigation, secondary (outlined) buttons and the big bands.
   - PHP Green `#008845`: the one website green. Primary action buttons (Donate, Give, Get Tickets, Sign Up, Email Us, Tell Us About You), selected states (chosen gift amount, active story filter), icons, stars, thin accent lines and short bold labels. Hover goes to `#006D37`. Not for paragraph text. Exception: when a give button sits beside outlined buttons (hero, Get Involved cards, paired button rows), add the class `quiet` so it is outlined navy like its neighbors and fills PHP Green only on hover. The header Donate button and the gift picker's Give button stay solid green, so a solid donate button is always on screen.
