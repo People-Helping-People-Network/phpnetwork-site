@@ -95,13 +95,16 @@ and suggest where it should live instead.
 
 ## Brand
 
+- The full guide is the PHP Messaging and Brand Guide. These rules match it. If one changes, change both, plus the email templates.
+- Emails use the same colors and logo. Email fonts: Instrument Serif falling back to Georgia for headlines, Source Sans 3 falling back to Arial for text.
 - Gold (`#D4A84B` and its darker text shade `#8A6A22`) is reserved for the gala only: the gala menu dot, the gala date lines and the gala card. Never use gold for anything else. Rating stars are PHP Green.
 - Light gray `#F6F7F9` for section bands.
 - Headlines: Instrument Serif. Body text: Source Sans 3.
 - Colors have fixed jobs:
   - Navy `#17324D`: headlines, body text, navigation, secondary (outlined) buttons and the big bands.
-  - Action Green `#368046`: every primary action button (Donate, Give, Get Tickets, Sign Up, Email Us, Tell Us About You) and selected states (chosen gift amount, active story filter). Hover goes to dark green `#2B6B3B`. Exception: when a give button sits beside outlined buttons (hero, Get Involved cards, paired button rows), add the class `quiet` so it is outlined navy like its neighbors and fills Action Green only on hover. The header Donate button and the gift picker's Give button stay solid green, so a solid donate button is always on screen.
-  - PHP Green `#49A25B`: the logo, icons, thin accent lines and fills only. Never use it for text or behind white text; it is too light to read.
+  - PHP Green `#008845`: the one website green. Primary action buttons (Donate, Give, Get Tickets, Sign Up, Email Us, Tell Us About You), selected states (chosen gift amount, active story filter), icons, stars, thin accent lines and short bold labels. Hover goes to `#006D37`. Not for paragraph text. Exception: when a give button sits beside outlined buttons (hero, Get Involved cards, paired button rows), add the class `quiet` so it is outlined navy like its neighbors and fills PHP Green only on hover. The header Donate button and the gift picker's Give button stay solid green, so a solid donate button is always on screen.
+  - Logo green `#00A352`: inside the logo files only. Never recolor the logo, and never use this green for buttons or text (white text on it is too hard to read).
+  - There are only these two greens. Do not add another, and do not bring back `#49A25B` or `#368046`.
 - Secondary buttons are outlined navy and turn solid navy on hover, with no underline.
 - Official name: The People Helping People Network, Inc. (EIN 16-1687844).
 - Tagline: "Ordinary Gifts. Extraordinary Impact."
