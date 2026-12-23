@@ -108,6 +108,10 @@ and suggest where it should live instead.
 - Secondary buttons are outlined navy and turn solid navy on hover, with no underline.
 - Official name: The People Helping People Network, Inc. (EIN 16-1687844).
 - Tagline: "Ordinary Gifts. Extraordinary Impact."
+- "Hope Changes Everything" is not a tagline. Use it only inside a specific campaign or story, never beside the logo or in a header.
+- What makes PHP different: "We start with a question: what do you have to give? It might be a skill, an hour, a meal or a dollar. We connect it to a real need, working alongside the local people who know that need best."
+- Say "100% of donations go directly to our programs" or "100% of your gift goes directly to our programs." Never say PHP is all-volunteer, volunteer-run or has no paid staff.
+- Logos: the main logo goes on white or light backgrounds. The all-white alternate goes on any dark background, or over a dark, calm part of a photo (never a face). The white-and-green version is for navy only.
 - Spell Heydi with a y, never Heidi. Avoid the word "shack" for her story.
 
 ## Facts to protect
