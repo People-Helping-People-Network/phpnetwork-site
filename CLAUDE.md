@@ -38,6 +38,7 @@ keep everything else exactly as it is, and never leave the site broken.
 - The Stories page has one Featured Story chosen by Jeff C. (currently Heydi). It is a top story, not the newest one: new stories never replace it unless he asks. To change it, update the featured card and `FEAT` in `index.html`.
 - Story pages are separate folders, one per story (for example `heydi/`). They share `assets/story.css`.
 - WordPress photos and the 990 tax PDFs are in `media/YEAR/MONTH/`.
+- `privacy/index.html` is the privacy policy. It is linked from every footer and from the fine print under each signup form. If the site starts collecting something new or uses a new outside service, update it and its "Last updated" date.
 - Redirect folders keep old WordPress links working: stories, news, founder, ourstory, leadership, financials, contact, volunteer, join, joinus, homepage, gala, gala-2027. Do not delete or rename them.
 - The stories list, gift picker, gala slideshow and leadership bios live in the JavaScript inside `index.html`. Edit them only when Jeff C. asks, and change nothing else in the script.
 
@@ -143,7 +144,7 @@ Moving phpnetwork.org to this site is a separate, planned project. Do not do any
 3. Add the `CNAME` file containing `phpnetwork.org`, then make the DNS change. Keep the email (MX) records untouched.
 4. Confirm that `phpnetwork.org/gala` still works and that a story link shared in a text shows its own photo and headline.
 
-Still open: privacy policy page, decide on the volunteer form, Search Console (submit `sitemap.xml`) and analytics, and moving the main page sections (Leadership, Financials and the rest) to their own pages so each gets its own link preview.
+Still open: decide on the volunteer form, Search Console (submit `sitemap.xml`) and analytics, and moving the main page sections (Leadership, Financials and the rest) to their own pages so each gets its own link preview.
 
 ## Our Method page
 
