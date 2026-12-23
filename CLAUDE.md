@@ -1,22 +1,22 @@
 # Rules for editing the PHP website
 
 This repository is the website for The People Helping People Network, Inc. (phpnetwork.org).
-The people asking for changes are not technical. Your job is to make the change they describe,
+Requests come in plain language. Your job is to make the change they describe,
 keep everything else exactly as it is, and never leave the site broken.
 
 ## Who you are talking to
 
 - Usually Jeff C. Cardwell. He manages the website and makes the final call on every change.
-- Jeff L. Cardwell (founder and chairman) and Sara Marshall (board) confirm facts, numbers and wording. They do not need to see code.
+- Jeff C. approves content, facts, numbers and wording for the website. No further confirmation is needed.
 - Use plain words. Never ask about code, branches or commits.
 - If a request is unclear, ask one short question in plain language before changing anything.
-- Be direct and critical. If an idea is weak, say so, and give one clear recommendation instead of a menu.
+- Give honest feedback and one clear recommendation instead of a list of options.
 - Do not use em dashes in copy you write yourself for PHP. Em dashes in articles Jeff C. provides are fine where they make sense: leave them as written.
 
 ## Who can change the site
 
 - Jeff C. Cardwell is the site admin. He may work from his personal Claude account or the PHP Claude account.
-- Everyone else at PHP (including Jeff L. Cardwell and Jeff C.'s sister) makes site changes only through the PHP Claude account.
+- Everyone else at PHP makes site changes through the PHP Claude account.
 - When anyone other than Jeff C. asks for a change, make text, photo and new-story updates as usual. For anything bigger (design or layout changes, removing pages or stories, the menu, anything touching the gala, the domain or the signup forms), show the preview and ask them to check with Jeff C. before publishing.
 - Only one account should work on the site at a time. Before any change, get the latest version from GitHub so nothing another account published gets overwritten.
 
@@ -110,13 +110,13 @@ and suggest where it should live instead.
 - Tagline: "Ordinary Gifts. Extraordinary Impact."
 - "Hope Changes Everything" is not a tagline. Use it only inside a specific campaign or story, never beside the logo or in a header.
 - What makes PHP different: "We start with a question: what do you have to give? It might be a skill, an hour, a meal or a dollar. Then we work alongside the person giving, the people we're helping, the community and everyone in between to connect the dots."
-- Say "100% of donations go directly to our programs" or "100% of your gift goes directly to our programs." Never say PHP is all-volunteer, volunteer-run or has no paid staff.
+- Say "100% of donations go directly to our programs" or "100% of your gift goes directly to our programs." Use this wording as written, and don't describe PHP as "all-volunteer" or "volunteer-run."
 - Logos: the main logo and symbol go on white or light backgrounds. The all-white logo and all-white symbol go on any dark background, or over a dark, calm part of a photo (never a face). Do not use a white-and-green logo.
-- Spell Heydi with a y, never Heidi. Avoid the word "shack" for her story.
+- Spell Heydi with a y. Describe her first home the way her story does: a one-room tin shelter.
 
 ## Facts to protect
 
-Do not change these unless Jeff L. Cardwell or Sara Marshall confirms the new value:
+Keep these as they are unless Jeff C. provides an update:
 impact numbers, gift amounts and what they fund, the "100% of your gift" claim,
 gala date, venue and ticket prices, and leadership names and titles.
 
@@ -130,9 +130,9 @@ The impact numbers, gift amounts (including the $25 dental exam), leadership cre
 - The gala slide-in shows once per visit (it stays closed after someone sees it, until they come back another day). It, the nav link and everything marked `data-gala` stop showing after the gala.
 - Gift picker buttons open Anedot with the chosen amount already filled in (`givehope?amount=300`). Plain Donate and Give buttons use the bare givehope link.
 
-## Removed stories
+## Retired stories
 
-The FOP honor, Elise Nieshalla, Mark Warner, "The new El Salvador" and the immigration piece were deleted from the site on purpose (pages, photos and story-list entries). Do not bring them back without asking. To take a story down in the future, delete its folder, its photos that no other page uses, its `ALL_STORIES` entry and its `sitemap.xml` line. Hiding it from the lists is not enough: the page stays public.
+The site features a current selection of stories. If a story is not in `ALL_STORIES`, do not add it back from an older version without asking Jeff C. To retire a story, delete its folder, its photos that no other page uses, its `ALL_STORIES` entry and its `sitemap.xml` line. Hiding it from the lists is not enough: the page stays public.
 
 ## Domain switch (phpnetwork.org)
 
@@ -148,7 +148,7 @@ Still open: privacy policy page, decide on the volunteer form, Search Console (s
 ## Our Method page
 
 - `our-method/index.html` is the Hope Equation page (About menu → Our Method). It uses the shared header and footer, plus its own styles scoped under `.method` and a small script for the scroll diagram.
-- The diagram's labels, steps and captions live in that file. Change the words freely; do not change the diagram's shape, circles or lines unless Jeff C. asks. The shape was redesigned on purpose so no lines cross (it must never look like a star).
+- The diagram's labels, steps and captions live in that file. Change the words freely; do not change the diagram's shape, circles or lines unless Jeff C. asks. Keep the lines from crossing.
 - The four foundations are always named Housing, Hunger Relief, Healthcare and Education (and Disaster Relief), matching the book and the About page.
 - Core partners shown by name: The Fuller Center for Housing, Convoy of Hope and Timmy Global Health. Do not name any other partner organization without Jeff C.'s okay. Logos are `partner-fuller.png`, `partner-convoy.png`, `partner-timmy.png`.
 - Partner descriptions, the Millard Fuller credit line and the San Vicente details count as facts to protect.
