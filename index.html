@@ -269,7 +269,7 @@ footer.ft a:hover{color:var(--greend);text-decoration:underline}
 .fline{font-size:15px;color:var(--soft);margin-top:16px;max-width:30em}
 .ft .logo span{white-space:nowrap}
 .ft nav{gap:8px!important}
-.fbot span{white-space:normal}
+.fbot span:not(.nowrap){white-space:normal}
 .nowrap{white-space:nowrap}
 .frate{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:15px;color:var(--soft);font-weight:600}
 .frate .stars{display:flex;gap:2px}
@@ -1086,7 +1086,7 @@ html,body{overflow-x:clip}
         <p class="sc-err" id="sc-err" hidden></p>
         <button class="btn give sc-go" type="submit">Keep Me Connected</button>
         <p class="ok" id="sc-ok" hidden>Thank you. Mailchimp opened a new tab to confirm your signup.</p>
-        <p class="sc-fine">By signing up, you agree to receive emails and occasional text messages from The People Helping People Network. Message and data rates may apply. You can unsubscribe at any time.</p>
+        <p class="sc-fine">By signing up, you agree to receive emails and occasional text messages from The People Helping People Network. Message and data rates may apply. You can unsubscribe at any time. See our <a href="privacy/">Privacy Policy</a>.</p>
       </form>
       <a class="sc-trust" href="#financials"><span class="stars" data-stars></span><b>Charity Navigator 4-star rated</b></a>
     </div>
@@ -1124,7 +1124,7 @@ html,body{overflow-x:clip}
       <input id="fb-em" name="MERGE0" type="email" placeholder="Email" aria-label="Email address" autocomplete="email" required>
       <input id="fb-mo" name="MERGE5" type="tel" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel" inputmode="tel" required>
       <button type="submit">Sign Up</button>
-      <p class="fb-consent">By signing up, you agree to receive emails and occasional text messages from The People Helping People Network. Message and data rates may apply. Unsubscribe anytime.</p>
+      <p class="fb-consent">By signing up, you agree to receive emails and occasional text messages from The People Helping People Network. Message and data rates may apply. Unsubscribe anytime. See our <a href="privacy/">Privacy Policy</a>.</p>
       <div class="fb-hp" aria-hidden="true"><input type="text" name="b_50758c41d2f925db5d8de66f3_9e56a2808d" tabindex="-1" value=""></div>
       <p class="fb-msg" id="fb-msg" role="status" hidden></p>
     </form>
@@ -1145,7 +1145,7 @@ html,body{overflow-x:clip}
     </div>
   </div>
   <div class="fbot">
-    <span>© <span class="yr">2026</span> The People Helping People Network, Inc. · <span class="nowrap">EIN 16-1687844</span></span>
+    <span>© <span class="yr">2026</span> The People Helping People Network, Inc. · <span class="nowrap">EIN 16-1687844</span> · <a href="privacy/">Privacy Policy</a></span>
     <span>3205 Madison Avenue, Indianapolis, IN 46227 · <a href="mailto:info@phpnetwork.org">info@phpnetwork.org</a></span>
   </div>
 </div></footer>
