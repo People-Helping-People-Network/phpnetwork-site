@@ -510,8 +510,12 @@ header.open .nav .ddm a{font-size:17px!important}
 .amt{font:inherit;font-weight:700;font-size:15px;white-space:nowrap;color:var(--title);background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:0 4px;min-height:44px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
 .amt:hover{border-color:var(--title)}
 .amt[aria-pressed=true]{background:var(--title);border-color:var(--title);color:#fff}
-.pv{margin-top:30px;min-height:101px}
-.pv b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(32px,3.24vw,45px);line-height:1.08;color:var(--title);max-width:12em}
+.pv{margin-top:18px;min-height:40px;text-wrap:balance}
+.pv b{display:inline;padding-bottom:5px;font-weight:700;font-size:21px;line-height:1.75;color:var(--title);background:linear-gradient(var(--act),var(--act)) 0 100%/100% 3px no-repeat}
+.pv b.go{animation:pvIn .4s ease-out,pvBar .8s cubic-bezier(.3,.7,.2,1)}
+@keyframes pvIn{from{opacity:0}}
+@keyframes pvBar{from{background-size:0 3px}}
+@media(prefers-reduced-motion:reduce){.pv b.go{animation:none}}
 .pk-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
 .pk-note{font-size:14px;color:var(--soft)}
 .pk-note b{color:var(--title)}
@@ -1168,7 +1172,7 @@ const GIFTS=[[25,"A dental exam and cleaning","dental","A dentist in a PHP surgi
 const money=n=>'$'+n.toLocaleString('en-US');
 document.getElementById('amts').innerHTML=GIFTS.map((g,i)=>`<button type="button" class="amt" data-i="${i}">${money(g[0])}</button>`).join('');
 document.getElementById('pkImgs').innerHTML=GIFTS.map((g,i)=>g[2]?`<img src="${g[2]}.jpg" alt="${g[3]}" data-i="${i}"${g[4]?` style="object-position:${g[4]}"`:''} loading="lazy">`:`<div class="pk-ph" data-i="${i}" role="img" aria-label="${g[3]}"><b>Photo needed</b><span>${g[3].replace('Photo needed: ','')}</span></div>`).join('');
-function pick(i){const g=GIFTS[i];document.getElementById('pvTxt').textContent=g[1];document.getElementById('pvBtn').textContent='Give '+money(g[0]);document.getElementById('pvBtn').href='https://secure.anedot.com/phpnetwork/givehope?amount='+g[0];
+function pick(i){const g=GIFTS[i];const t=document.getElementById('pvTxt');t.textContent=g[1];t.classList.remove('go');void t.offsetWidth;t.classList.add('go');document.getElementById('pvBtn').textContent='Give '+money(g[0]);document.getElementById('pvBtn').href='https://secure.anedot.com/phpnetwork/givehope?amount='+g[0];
 document.querySelectorAll('.amt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));document.querySelectorAll('#pkImgs>*').forEach(im=>im.classList.toggle('on',im.dataset.i==i))}
 document.getElementById('amts').addEventListener('click',e=>{const b=e.target.closest('.amt');if(b)pick(+b.dataset.i)});
 pick(2);
